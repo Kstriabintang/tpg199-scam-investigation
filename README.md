@@ -60,7 +60,7 @@
 ## How the scheme works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Invite link from a friend,<br/>relative or group chat"] --> B["Register on tpg199.com<br/>(+62 phone, PIN, invite code)"]
     B --> C["'Isi Saldo'<br/>top up the balance<br/>(bank, QR, USDT-TRC20)"]
     C --> D["Pay 'Jaminan Kerja'<br/>for a grade<br/>JR · SR · CR · FE levels"]
