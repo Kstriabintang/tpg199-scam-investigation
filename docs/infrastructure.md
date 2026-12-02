@@ -53,6 +53,8 @@ Other people had scanned sibling sites before this investigation. urlscan.io's p
 
 `atrclll.net` is a differently branded register page that loaded the same hidden-iframe host (per urlscan's index) and uses the same Cloudflare nameserver pair. Whether it belongs to the same operation is not established here.
 
+The investigator then submitted `tpg199.com` and `tpg01.com` to urlscan.io on 2 December 2026 (17:50 and 17:55 UTC), the first scans of either name there. Both carry the same automated label and **both are indexed under `sfefsege88.shop`** as well: [01a237e1…](https://urlscan.io/result/01a237e1-10a3-70f8-a1af-27dc0e2d7de0/) (`tpg199.com`) and [01a237e5…](https://urlscan.io/result/01a237e5-bb32-70fa-abdd-48098fc52025/) (`tpg01.com`). Table: [`evidence/third-party/urlscan_scans_investigator.tsv`](../evidence/third-party/urlscan_scans_investigator.tsv).
+
 Derived table with full scan IDs: [`evidence/third-party/urlscan_scans_sfefsege88.tsv`](../evidence/third-party/urlscan_scans_sfefsege88.tsv); WHOIS and DNS for the four names in [`evidence/dns-whois/`](../evidence/dns-whois/).
 
 ### Wayback Machine snapshots

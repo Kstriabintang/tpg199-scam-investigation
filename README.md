@@ -214,6 +214,7 @@ The web and API origin servers stay hidden behind Cloudflare: no unproxied subdo
 | 2026-12-01 16:50 | New promo image uploaded for a one-day recruiting event on 2 Dec | OSS `Last-Modified` |
 | 2026-12-02 | This investigation; reports filed with 9 organisations | [takedown log](docs/takedown-log.md) |
 | 2026-12-02 17:16 – 17:25 | The scheme's public URLs saved to the Wayback Machine | [snapshots](docs/infrastructure.md#wayback-machine-snapshots) |
+| 2026-12-02 17:50 / 17:55 | `tpg199.com` and `tpg01.com` submitted to urlscan.io; both scans are indexed under `sfefsege88.shop` | [urlscan.io](docs/infrastructure.md#independent-records) |
 
 ---
 
