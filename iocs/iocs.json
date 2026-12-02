@@ -89,8 +89,8 @@
       "indicator": "sfefsege88.shop",
       "type": "domain",
       "role": "hidden-iframe host; Coruna-like iOS exploit framework; fake Cloudflare gate",
-      "first_seen_utc": "",
-      "registrar": "unknown (registry rate-limited)",
+      "first_seen_utc": "2026-10-19T13:38:24Z",
+      "registrar": "Gname.com (GMO Registry RDAP)",
       "hosting": "Cloudflare",
       "confidence": "high"
     },
@@ -101,6 +101,24 @@
       "first_seen_utc": "",
       "registrar": "",
       "hosting": "Cloudflare 172.67.185.75 104.21.19.62",
+      "confidence": "high"
+    },
+    {
+      "indicator": "palateglobal88.com",
+      "type": "domain",
+      "role": "serves the 'employee handbook' PDFs; same Cloudflare NS pair",
+      "first_seen_utc": "2026-03-13T08:18:13Z",
+      "registrar": "GMO Internet Group (Onamae.com)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pg-palate.com",
+      "type": "domain",
+      "role": "'PG Employee Handbook' page (QR target in the 'Regarding PG' poster); links to handbook PDFs, Telegram, WhatsApp channel",
+      "first_seen_utc": "2026-04-14T10:27:14Z",
+      "registrar": "Name SRS AB",
+      "hosting": "Cloudflare",
       "confidence": "high"
     },
     {
@@ -221,6 +239,42 @@
       "confidence": "high"
     },
     {
+      "indicator": "https://palateglobal88.com/Buku_Pegangan_Karyawan_PG.pdf",
+      "type": "url",
+      "role": "employee handbook (Indonesian), 22 pages",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://palateglobal88.com/PG_Employee_Handbook.pdf",
+      "type": "url",
+      "role": "employee handbook (English), 22 pages",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://t.me/THE_PALATE_GLOBAL",
+      "type": "url",
+      "role": "Telegram channel linked from pg-palate.com",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "Telegram",
+      "confidence": "medium"
+    },
+    {
+      "indicator": "https://whatsapp.com/channel/0029VbCEprk8kyySl454ht3u",
+      "type": "url",
+      "role": "WhatsApp channel linked from pg-palate.com",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "WhatsApp",
+      "confidence": "medium"
+    },
+    {
       "indicator": "c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b",
       "type": "sha256",
       "role": "tpg199.com/static/js/index.82aae029.js (app bundle)",
@@ -257,6 +311,24 @@
       "confidence": "high"
     },
     {
+      "indicator": "04970cd8f266a1f168f502f3da93c9367e973107d2c0f09a523728ee49746466",
+      "type": "sha256",
+      "role": "Buku_Pegangan_Karyawan_PG.pdf",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "13bb5f675a1b1c214f84a3177fe05eb3f5646f5bf2ff904d3889a80a42d58809",
+      "type": "sha256",
+      "role": "PG_Employee_Handbook.pdf",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
       "indicator": "__UNI__FFB4B97",
       "type": "app-id",
       "role": "DCloud uni-app AppID in bundle and analytics beacon",
@@ -286,7 +358,7 @@
     {
       "indicator": "20201977681",
       "type": "company-id",
-      "role": "Colorado entity 'The Palate Global Ltd' named in the scam's material (existence only; involvement unknown)",
+      "role": "Colorado entity formed 2020-11-16 as 'TBI Venture', delinquent 2022, renamed 'The Palate Global Ltd' 2025-12-30 (filer not public; involvement unknown)",
       "first_seen_utc": "2020-11-16",
       "registrar": "",
       "hosting": "",

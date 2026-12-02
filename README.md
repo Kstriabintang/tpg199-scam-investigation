@@ -30,15 +30,15 @@
 
 ## TL;DR
 
-- **What it is.** `tpg199.com` runs a mobile web app called **PG** that "hires" Indonesians as permanent employees. To get a position you top up a balance and pay a **"Jaminan Kerja" (Job Guarantee)**, from tens of thousands to millions of rupiah. Daily "tasks" (rating restaurants for Rp 2.100 each) are the cover; the real money is **recruiting**: referral rewards and a three-level downline commission (Team A 10 %, B 5 %, C 2 %). This is a Ponzi scheme with a pyramid on top.
-- **The app gives itself away.** Its own code holds the pay-to-join message, a ready-made "your withdrawal is waiting for the tax office, 72 hours" excuse that **still names another scam brand (COSCOIN)**, a "Pajak" (tax) line on withdrawals, Indian IFSC + USDT-TRC20 payout fields, and a Thai baht exchange rate in the API. One kit, reused across countries.
-- **Its social proof is generated.** The public API returns **205 "referral reward" announcements built from only 6 amounts**, one per grade.
+- **What it is.** `tpg199.com` runs a mobile web app called **PG** that "hires" Indonesians as permanent employees. To get a position you top up a balance and pay a **"Jaminan Kerja" (Job Guarantee)**, from tens of thousands to millions of rupiah. Daily "tasks" (rating restaurant photos, from Rp 2.100 per task at the entry level) are the cover; the real money is **recruiting**: referral rewards and a three-level downline commission (Team A 10 %, B 5 %, C 2 %). The published rules have the structure of a **pyramid scheme**, and with no visible revenue other than deposits, payouts can only come from deposits (**Ponzi**). Its own employee handbook promises a JR3 member **Rp 135.000 a day, Rp 49.275.000 a year, for a Rp 4.560.000 deposit**.
+- **The app gives itself away.** Its own code holds the pay-to-join message, a ready-made "your withdrawal is waiting for the tax office, 72 hours" notice left over from a deployment branded **COSCOIN**, a name US and UK authorities have issued fraud warnings about, a "Pajak" (tax) line on withdrawals, Indian IFSC + USDT-TRC20 payout fields, and a Thai baht exchange rate in the API. One kit, reused across countries.
+- **Its social proof is generated.** The public API returns **205 "referral reward" announcements in a fixed order**: the first 119 cycle through the same six grades (FE1 → JR2 → FE3 → JR3 → FE2 → JR1) without a single break, the rest repeat the cycle without JR1, and none has a date or time. FE1, FE2 and FE3 appear exactly 36 times each, although FE3 needs a Rp 81.880.000 deposit.
 - **It also targets the visitor's phone.** Every page load embeds a **hidden 0×0 iframe** to `sfefsege88.shop`. That iframe serves an obfuscated framework that **matches Google GTIG's published description of the "Coruna" iOS exploit kit** (used, per GTIG, by UNC6691, a financially motivated actor operating from China, to steal financial information), wrapped in a telemetry layer whose Chinese comments talk about a **"chain decryptor"**. It also ships a **fake Cloudflare "Verify you are human" page**.
-- **Infrastructure.** 8 domains sit on the same Cloudflare nameserver pair (`demi`/`woz`), a strong sign of a single account; images sit in an **Alibaba Cloud OSS** bucket in Singapore, recruitment mail on **Alibaba Mail**, and a **fake Google Play page** on **Amazon S3 + CloudFront**. `tpg199.com` and its mirror `tpg01.com` were registered **4 seconds apart**.
+- **Infrastructure.** 10 domains sit on the same Cloudflare nameserver pair (`demi`/`woz`), a strong sign of a single account; images sit in an **Alibaba Cloud OSS** bucket in Singapore, recruitment mail on **Alibaba Mail**, and a **fake Google Play page** on **Amazon S3 + CloudFront**. `tpg199.com`, `palateglobal88.com` (which hosts the "employee handbook") and the mirror `tpg01.com` were registered **within 4 seconds**.
 - **Status.** Reported on 2 December 2026 to Indonesia's Komdigi and OJK, the registrars (GMO Internet, Gname), Cloudflare, AWS, Alibaba Cloud, Google Safe Browsing and Netcraft. See the [takedown log](docs/takedown-log.md).
 
 > [!WARNING]
-> **If you or a relative uses PG on an iPhone:** check *Settings → General → About*. iOS **below 17.4** is in the range the Coruna kit targets (13.0 – 17.2.1, with later fixes in 17.3/17.4). Update now; if you cannot, turn on **Lockdown Mode** and change your banking and e-wallet passwords. Panduan Bahasa Indonesia: [docs/untuk-korban.md](docs/untuk-korban.md).
+> **If you or a relative uses PG on an iPhone:** iOS **17.2.1 and older** is the published target range of the Coruna kit. **Update to the newest iOS your iPhone offers, whatever version you have now**; if you cannot, turn on **Lockdown Mode** (Google reports that the kit stops when it detects it). Then change your banking and e-wallet passwords. Which exploits this particular build serves is unknown, so no iOS version is presented here as safe. Panduan Bahasa Indonesia: [docs/untuk-korban.md](docs/untuk-korban.md).
 
 ---
 
@@ -49,11 +49,12 @@
 | 1 | Paying a "Job Guarantee" is the entry ticket, and the balance must be topped up first | [code card](docs/img/inspect/01-job-guarantee.png) · [promo article](docs/img/promo-public/job-guarantee-why.jpg) |
 | 2 | Withdrawals come with a pre-written "tax" stall that names a different scam (COSCOIN) | [code card](docs/img/inspect/02-withdrawal.png) |
 | 3 | Rewards are for recruiting: per-recruit cash + Team A/B/C 10 %/5 %/2 % on downline upgrades | [promo 2026-12-02](docs/img/promo-public/special-benefits-2026-12-02.jpg) |
-| 4 | 205 "referral reward" notices, 6 amounts: fabricated social proof | [API card](docs/img/inspect/05-social-proof.png) |
+| 4 | 205 "referral reward" notices in a fixed grade rotation, with equal counts and no timestamps: generated social proof | [API card](docs/img/inspect/05-social-proof.png) |
 | 5 | Hidden 0×0 iframe on every page → Coruna-like iOS exploit framework + fake Cloudflare challenge | [view-source](docs/img/screens/07-view-source-hidden-iframe.png) · [loader card](docs/img/inspect/07-loader.png) · [trait table](docs/img/inspect/08-coruna-traits.png) |
-| 6 | Borrowed legitimacy: "partner of the Indonesian government", a fake Google Play page, a wall of real food-platform logos, a Colorado company filing and a claimed Indonesian PT decree | [screens](#the-app-as-a-visitor-sees-it) · [legitimacy](docs/scheme.md#how-it-looks-legitimate) |
-| 7 | One operator: 8 domains on one Cloudflare nameserver pair, `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
+| 6 | Borrowed legitimacy: "partner of the Indonesian government", a fake Google Play page, a wall of real food-platform logos, a dormant Colorado company renamed to the brand in December 2025, and a real Indonesian micro company registered for consulting and advertising, not finance | [screens](#the-app-as-a-visitor-sees-it) · [legitimacy](docs/scheme.md#how-it-looks-legitimate) |
+| 7 | One operator: 10 domains on one Cloudflare nameserver pair, `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
 | 8 | Older than the domain: backend content dates back to **January 2025**; the current domains were registered in **March 2026** | [timeline](#timeline) |
+| 9 | The scheme's own handbook promises a JR3 member Rp 135.000 a day and Rp 49.275.000 a year on a Rp 4.560.000 deposit (on its own figures, 10.8 times the deposit a year) | [handbook table](docs/img/promo-public/handbook-p11-guarantee-table.jpg) · [grades](docs/scheme.md#grades-and-rewards) |
 
 ---
 
@@ -64,18 +65,18 @@ flowchart TB
     A["Invite link from a friend,<br/>relative or group chat"] --> B["Register on tpg199.com<br/>(+62 phone, PIN, invite code)"]
     B --> C["'Isi Saldo'<br/>top up the balance<br/>(bank, QR, USDT-TRC20)"]
     C --> D["Pay 'Jaminan Kerja'<br/>for a grade<br/>JR · SR · CR · FE levels"]
-    D --> E["Daily 'tasks'<br/>rate restaurant photos<br/>Rp 2.100 each"]
+    D --> E["Daily 'tasks'<br/>rate restaurant photos<br/>from Rp 2.100 per task"]
     D --> F["Recruit others<br/>referral reward per recruit<br/>+ Team A 10% · B 5% · C 2%"]
-    F -->|new deposits pay<br/>older members| E
+    F -->|"deposits: the only<br/>visible source of payouts"| E
     E --> G["Request withdrawal"]
-    G --> H{"Small early withdrawals<br/>may go through<br/>(typical of Ponzi schemes)"}
-    H -->|"upgrade, 'tax',<br/>fee, 72-hour review"| I["Funds frozen<br/>deposit lost"]
+    G --> H{"Typical of this kind of scheme:<br/>small early withdrawals<br/>go through"}
+    H -->|"upgrade, 'tax',<br/>fee, 72-hour review"| I["Typical outcome:<br/>funds frozen,<br/>deposit lost"]
     style D fill:#F04438,color:#fff,stroke:#F04438
     style F fill:#F5A524,color:#0B1220,stroke:#F5A524
     style I fill:#0B1220,color:#fff,stroke:#F04438
 ```
 
-The app promises the deposit is "always the personal property of the employee", refundable "at any time" and automatically after one year ([promo article](docs/img/promo-public/job-guarantee-promise-and-upgrade.jpg)). The same article says moving up a grade means **paying the higher guarantee in full first**, and the code already carries the excuse for when withdrawals stop. Details, grades and the promo calendar: **[docs/scheme.md](docs/scheme.md)**.
+The app promises the deposit is "always the personal property of the employee", refundable "at any time" and automatically after one year ([promo article](docs/img/promo-public/job-guarantee-promise-and-upgrade.jpg)). The same article says moving up a grade means **paying the higher guarantee in full first**, and the code already carries a withdrawal-delay notice left over from a deployment branded COSCOIN. Details, grades and the promo calendar: **[docs/scheme.md](docs/scheme.md)**.
 
 ---
 
@@ -102,7 +103,7 @@ The app is a **uni-app (DCloud)** H5 build with **64 routes**, many named in pin
 
 <img src="docs/img/inspect/04-api-init.png" alt="Login/init config">
 
-<img src="docs/img/inspect/05-social-proof.png" alt="205 notices, 6 amounts">
+<img src="docs/img/inspect/05-social-proof.png" alt="205 notices in a fixed grade rotation">
 
 `api.tpg199.com` and `pgapi.vip` return **byte-identical** `Login/init` responses (1,357 bytes): one backend behind two names. More endpoints and the full analysis: **[docs/technical-analysis.md](docs/technical-analysis.md)**.
 
@@ -123,7 +124,7 @@ The same host also serves a **fake Cloudflare challenge** (`/cf-gate.js`), rende
 <img src="docs/img/inspect/09-fake-cloudflare-gate.png" alt="Fake Cloudflare 'Verify you are human' page" width="640">
 
 > [!NOTE]
-> **What is and is not claimed.** The framework *matches the published description* of Coruna on nine traits and is similar on a tenth. No exploit was executed or retrieved; later stages are normally served only to vulnerable iOS Safari. Infection of any specific device is not claimed. The loader is **not** published here, only hashes and short excerpts.
+> **What is and is not claimed.** The framework *matches the published descriptions* of Coruna's web framework (Google GTIG, cside) on every trait in the table; its global name, salt and module names differ, which fits a different build of the same framework. No exploit was executed or retrieved; later stages are normally served only to vulnerable iOS Safari. Infection of any specific device is not claimed. The loader is **not** published here, only hashes and short excerpts.
 
 ---
 
@@ -140,7 +141,9 @@ flowchart TB
         WEB["thepalateglobal.com<br/>'official site' (nginx 404)"]
         PV["www.pgapp01.vip<br/>promo video"]
         IF["8822102659.sfefsege88.shop<br/>hidden iframe · exploit framework<br/>fake Cloudflare gate"]
+        HB["pg-palate.com → palateglobal88.com<br/>'employee handbook' PDFs"]
     end
+    HB --> TG["Telegram channel THE_PALATE_GLOBAL<br/>WhatsApp channel"]
     T1 --> API
     T1 --> WS
     T1 --> PV
@@ -164,7 +167,9 @@ flowchart TB
 | `pg-mr.com` | "company" landing, mail | 2008-10-29 (aged domain) | Gname | Cloudflare · Alibaba Mail SG |
 | `thepalateglobal.com` | "official website" in config | 2026-01-04 | Gname | Cloudflare (nginx 404) |
 | `pgapp01.vip` | promo video (`video_url` on the home feed) | 2026-04-03 | Gname | Cloudflare |
-| `sfefsege88.shop` | hidden iframe, exploit framework | pending registry lookup | pending | Cloudflare |
+| `sfefsege88.shop` | hidden iframe, exploit framework | 2026-10-19 13:38:24 | Gname | Cloudflare |
+| `palateglobal88.com` | serves the "employee handbook" PDFs | 2026-03-13 08:18:13 | GMO Internet (Onamae.com) | Cloudflare |
+| `pg-palate.com` | handbook page; links to the PDFs, a Telegram and a WhatsApp channel | 2026-04-14 10:27:14 | Name SRS AB | Cloudflare |
 | `pgapp.work` | fake Google Play install page | 2026-05-30 | Gname | AWS S3 + CloudFront |
 | `oursupingyou.cc` | support chat link | 2026-05-09 | Dominet (HK) | suspended (clientHold) |
 | `pg1oss.oss-ap-southeast-1.aliyuncs.com` | images, promo material | — | — | Alibaba Cloud OSS |
@@ -177,16 +182,22 @@ The web and API origin servers stay hidden behind Cloudflare: no unproxied subdo
 
 | Date (UTC) | Event | Source |
 |---|---|---|
-| 2020-11-16 | "The Palate Global Ltd" formed in Colorado (registered agent address presented as "headquarters") | Colorado open data |
+| 2020-11-16 | Colorado entity 20201977681 formed, under the name **"TBI Venture"** | Colorado open data |
+| 2022-04-01 | The entity becomes delinquent | Colorado open data |
 | 2025-01-09 | Earliest backend content (`首页介绍`, "home intro") | `index/shouye` API |
 | 2025-03-22 | "Regarding PG" article created | `Login/rules` API |
+| 2025-12-30 | Two online filings, two minutes apart: delinquency cured, principal address changed, name corrected to **"The Palate Global Ltd"** | Colorado open data |
 | 2026-01-04 | `thepalateglobal.com` registered | WHOIS |
 | 2026-03-13 08:02 | `pgapi.vip` registered | WHOIS |
-| 2026-03-13 08:18 | `tpg199.com` (:11) and `tpg01.com` (:15) registered | WHOIS |
+| 2026-03-13 08:18 | `tpg199.com` (:11), `palateglobal88.com` (:13) and `tpg01.com` (:15) registered | WHOIS |
 | 2026-04-03 | `pgapp01.vip` (promo video host) registered | WHOIS |
-| 2026-04-08 | Date on the claimed Indonesian PT Perorangan decree | promo image |
+| 2026-04-08 | Indonesian PT Perorangan "THE PALATE GLOBAL" registered (decree confirmed on the Ministry of Law's AHU e-service) | AHU |
+| 2026-04-14 | `pg-palate.com` (handbook page) registered | WHOIS |
 | 2026-05-30 | `pgapp.work` (fake Play page) registered | WHOIS |
-| 2026-10-05 | "Hard limit" rule dated in the iframe loader's comments | loader source |
+| 2026-07-20 | Handbook PDF last modified | HTTP `Last-Modified` |
+| 2026-09-27 | Paid press release via GlobePRwire names `pg-mr.com` as the company site | [FinancialContent](https://www.financialcontent.com/article/globeprwire-2026-9-27-the-palate-global-advances-the-development-of-a-digital-dining-information-system) |
+| 2026-10-05 | "Hard limit" rule dated in the iframe loader's comments (two weeks before the iframe host was registered) | loader source |
+| 2026-10-19 | `sfefsege88.shop` (iframe host) registered | registry RDAP |
 | 2026-11-23 / 24 | "Building Blessings" and "Special Benefits" events published | `Login/rules` API |
 | 2026-12-01 16:50 | New promo image uploaded for a one-day recruiting event on 2 Dec | OSS `Last-Modified` |
 | 2026-12-02 | This investigation; reports filed with 9 organisations | [takedown log](docs/takedown-log.md) |
@@ -197,7 +208,7 @@ The web and API origin servers stay hidden behind Cloudflare: no unproxied subdo
 
 - **Passive only.** Public pages, public API calls an anonymous visitor's browser makes anyway, WHOIS/RDAP, DNS, certificate transparency, passive DNS. No account was created, no login, no form submitted to the scam, no scanning or load on its servers.
 - **The exploit framework was decoded statically** (base64 and XOR layers) and never executed. Its next stages were not requested.
-- **Victims are not identified.** This case started because a family member had joined; nothing about any participant appears here. Masked numbers in the API data are masked further.
+- **Victims are not identified.** This case started because someone close to me had joined; nothing about any participant appears here. Masked numbers in the API data are masked further.
 - **Third parties are protected.** Names of individuals that appear in the scam's documents, a group photo of unidentified people, and QR codes are redacted. Real brands shown (Cloudflare, Google Play, TripAdvisor and others) are victims of impersonation, not participants.
 - **Withheld:** the full app bundle and the iframe loader (hashes and excerpts only), and original unredacted images. They are kept, with SHA-256 hashes, for the authorities.
 
@@ -248,6 +259,6 @@ Kalau Anda atau keluarga sudah terlanjur ikut: **berhenti isi saldo, jangan mere
 
 ## Disclaimer
 
-This is an independent, good-faith security and fraud analysis built from publicly reachable material, published to warn potential victims and to support takedown. Statements about the operators are limited to what the evidence shows; where something is inferred, the text says so. Company registrations mentioned exist on public registers; whether their named officers are involved or have had their names borrowed is unknown, and their names are therefore redacted. Corrections: open an issue or reach me through [ksatriabintangsamudra.com](https://ksatriabintangsamudra.com).
+This is an independent, good-faith security and fraud analysis built from publicly reachable material, published to warn potential victims and to support takedown. Statements about the operators are limited to what the evidence shows; where something is inferred, the text says so. Company registrations mentioned exist on public registers; whether their named officers or founders have any role in the scheme, act as nominees or have had their names borrowed is unknown, and their names are therefore redacted. Who filed the December 2025 Colorado documents is not on the public record, and the people who originally formed the entity are not suggested to be involved. Corrections: open an issue or reach me through [ksatriabintangsamudra.com](https://ksatriabintangsamudra.com).
 
 Text and images © 2026 Ksatria Bintang Samudra, licensed [CC BY 4.0](LICENSE). Scripts in `tools/` are MIT.

@@ -76,11 +76,11 @@ Rupiah (`bizhong: "Rp"`), `smsCode: "62"`, `zone_offset_seconds: 25200` (UTC+7, 
 
 <img src="img/inspect/05-social-proof.png" alt="205 notices">
 
-- `notice_list`: 205 entries, each "Congratulations to employee ******NNNNN for recommending {grade} to join and getting Rp {amount} referral reward!". Each grade maps to exactly one amount.
+- `notice_list`: 205 entries, each "Congratulations to employee ******NNNNN for recommending {grade} to join and getting Rp {amount} referral reward!". Each grade maps to exactly one amount, 14 % of that grade's deposit in the handbook. The grades follow a fixed rotation and no entry has a timestamp ([details](scheme.md#the-referral-reward-ticker)).
 - `shouyilist` and `rankinglist`: "top earners" with masked usernames and avatars from `/uploads/20260315/...`, the same handful of avatar files reused across entries.
 - `rankinglist`: 200 entries across 13 levels (Intern, JR1–3, SR1–3, CR1–3, FE1–3); `shouyilist`: 150 entries whose "commission" repeats the ticker's six amounts.
 - `video_url`: `https://www.pgapp01.vip/pg-in.mp4`, a 52 MB promo video on yet another domain under the same Cloudflare nameserver pair.
-- `goodslist`: 10 "tasks", each a TripAdvisor CDN restaurant photo, commission `"2.100"`.
+- `goodslist`: 10 "tasks", each a TripAdvisor CDN restaurant photo, commission `"2.100"` (the Intern rate an anonymous visitor sees; the handbook's per-task rate rises with the grade).
 - `gundong`: one admin entry titled `首页介绍` ("home page introduction"), created **2025-01-09 05:23 UTC**. The backend is older than the March 2026 domains.
 
 ### `Login/rules`: promo calendar
@@ -108,7 +108,7 @@ The first line of `index.html` on both `tpg199.com` and `tpg01.com`:
 
 Zero size, positioned off-screen, loaded before the app. In a mobile browser it continues to `/static/35f84f903156092fae6f232cc79fc288.html?ch=8822102659&s=tpg199.com`, which pulls `/cf-gate.css?v=10` and `/cf-gate.js?v=15` and posts to `/static/diag-panel`.
 
-**Cloaking.** A plain `curl` of `/s/8822102659` returns an empty body, while a real mobile browser is taken on to the loader page. The loader page itself was retrieved with the `/s/` page as referrer.
+**Cloaking.** A plain `curl` of `/s/8822102659` returns an empty body, while a real mobile browser is taken on to the loader page. The loader page was retrieved with the `/s/` page as referrer, as a browser sends it; it also answers a direct request without a referrer.
 
 <img src="img/inspect/06-network.png" alt="Network log">
 
@@ -124,17 +124,21 @@ SHA-256 `282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d` (59,9
 - wraps a global `qbrdr`, described as "**链子解密器**" (**chain decryptor**), with beacons on call, return and throw;
 - ends with "面板已挂载，等待链子动作…" ("panel mounted, waiting for the chain to act…").
 
-**b) An obfuscated framework** under `globalThis.Lwgums`: a table of base64-encoded modules keyed by 40-hex names, executed with `new Function(atob(...))`; strings stored as integer arrays decoded with `.map(x => {return String.fromCharCode(x ^ N);})`; integers written as XOR pairs; BigInt with a 39-bit mask (`549755813887`); a tiny `WebAssembly.Module` / `Instance` probe and `WebAssembly.Table`; a hidden MathML element (`<math style='display: none'><mrow mathcolor="blue"><mn>14</mn></mrow></math>`); `navigator.webdriver` and an `indexedDB.open(<random>)` check; parsing of Safari's `Version/` token.
+**b) An obfuscated framework** under `globalThis.Lwgums`: a table of base64-encoded modules keyed by 40-hex names, executed with `new Function(atob(...))`; strings stored as integer arrays decoded with `.map(x => {return String.fromCharCode(x ^ N);})`; integers written as XOR pairs; BigInt with a 39-bit mask (`549755813887`); a tiny `WebAssembly.Module` / `Instance` probe and `WebAssembly.Table`; a hidden MathML element (`<math style='display: none'><mrow mathcolor="blue"><mn>14</mn></mrow></math>`); `navigator.webdriver` and an IndexedDB Blob test (`indexedDB.open(<random>)`, `createObjectStore`, then a test for the error text "BlobURLs are not yet supported"); `RTCPeerConnection` / `RTCIceGatherer` checks; a string `ldm_mml_t` next to the MathML probe and a `!globalThis.WebGLRenderingContext` test; parsing of Safari's `Version/` token, with iOS version constants from 100000 to 170300 written as XOR pairs; resource names computed as `IM(e.p + M).substring(0,40)` from a 16-hex value set by `hnJNrf("9eb2b99484c8f631")`; and, in the outer script, status codes 0 / 1000 / 1001 / 1003 with version boundaries `13E4` / `16E4`.
 
 <img src="img/inspect/07-loader.png" alt="Loader excerpts">
 
 ### Comparison with Coruna
 
-Google's Threat Intelligence Group described **Coruna** on 4 March 2026: an iOS exploit kit with five chains and 23 exploits for iOS 13.0 – 17.2.1, seen "on fake Chinese websites mostly related to finance", delivered through "a hidden iFrame", and used by **UNC6691**, a financially motivated actor operating from China, to steal financial information. cside published a teardown of the web framework on 8 March 2026.
+Google's Threat Intelligence Group described **Coruna** (named so by its developers, per GTIG) on 4 March 2026: an iOS exploit kit with five chains and 23 exploits for iOS 13.0 – 17.2.1, seen "on fake Chinese websites mostly related to finance", delivered through "a hidden iFrame", and used by **UNC6691**, a financially motivated actor operating from China, to steal financial information. GTIG also reports that the kit has passed between several sets of users. cside published a teardown of the web framework on 8 March 2026 (updated 20 July 2026).
 
 <img src="img/inspect/08-coruna-traits.png" alt="Trait comparison">
 
-**Assessment.** The sfefsege88.shop loader matches the published Coruna web framework on nine distinctive traits and is similar on a tenth. It is reasonable to treat `8822102659.sfefsege88.shop` as **Coruna-family exploit delivery infrastructure**. Not established: which exploits it serves, whether any device was compromised, or whether the scam operators run the kit themselves or rent the iframe slot. The next stages were not requested, because that would mean impersonating a vulnerable iPhone to an exploit server.
+**Assessment.** The sfefsege88.shop loader matches the published Coruna web framework on every trait in the table, including the less obvious ones: resource names derived from a hash of a 16-hex salt plus an ID, cut to 40 characters, the naming scheme both GTIG and cside describe; the status codes and version boundaries; the IndexedDB Blob private-browsing test; the Lockdown Mode and WebRTC checks.
+
+**Differences.** The global name (`Lwgums`; cside's sample: `vKTo89`), the salt, and the 40-hex module names, which were not found in cside's published list. `sfefsege88.shop` is in neither write-up's indicators. The "Hermes" telemetry wrapper and the fake Cloudflare gate are described in neither. Reading: the same framework, a different build, with an operator-side wrapper added.
+
+It is reasonable to treat `8822102659.sfefsege88.shop` as **Coruna-family exploit delivery infrastructure**. The UNC6691 attribution is GTIG's statement about the kit; nothing here identifies PG's operators as UNC6691. Not established: which exploits it serves, whether any device was compromised, or whether the scam operators run the kit themselves or rent the iframe slot. The next stages were not requested, because that would mean impersonating a vulnerable iPhone to an exploit server.
 
 ### The fake Cloudflare gate
 

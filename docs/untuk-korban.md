@@ -7,10 +7,12 @@ Kalau Anda atau keluarga ikut **PG / The Palate Global** (tpg199.com, tpg01.com,
 ## Apa yang sebenarnya terjadi
 
 - **Ini bukan lowongan kerja.** Perusahaan sungguhan tidak meminta karyawan membayar "Jaminan Kerja" sebelum bekerja.
-- **Uang datang dari anggota baru.** "Tugas" memberi rating restoran (Rp 2.100 per tugas) hanya kedok. Penghasilan besar datang dari merekrut orang lain: komisi bawahan Tim A 10 %, Tim B 5 %, Tim C 2 %. Ini skema Ponzi dan piramida.
-- **Pengumuman "hadiah referral" di beranda itu palsu.** Ada 205 pengumuman, tetapi hanya memakai 6 nominal yang diulang-ulang.
-- **Alasan penarikan ditahan sudah disiapkan di dalam kode.** Teksnya: "perlu membayar pajak dan menunggu departemen pajak … 72 jam". Teks itu masih menyebut nama penipuan lain, **COSCOIN**.
+- **Uang datang dari anggota baru.** "Tugas" memberi rating foto restoran (mulai Rp 2.100 per tugas di level terbawah) hanya kedok. Penghasilan besar datang dari merekrut orang lain: komisi bawahan Tim A 10 %, Tim B 5 %, Tim C 2 %. Aturan yang mereka umumkan sendiri berbentuk skema piramida. Karena tidak terlihat sumber pendapatan lain selain setoran anggota, pembayaran hanya bisa berasal dari setoran (skema Ponzi).
+- **Buku panduan mereka sendiri menjanjikan hasil yang mustahil.** Di tabelnya, level JR3 menyetor Rp 4.560.000 dan dijanjikan Rp 135.000 per hari atau Rp 49.275.000 per tahun, hanya untuk memberi rating 25 foto restoran sehari. Itu sekitar 10 kali lipat setoran dalam setahun.
+- **Pengumuman "hadiah referral" di beranda dibuat oleh sistem.** Dari 205 pengumuman, 119 yang pertama berputar dengan urutan level yang persis sama (FE1, JR2, FE3, JR3, FE2, JR1, lalu ulang), dan tidak ada satu pun yang bertanggal atau berjam.
+- **Pesan penundaan penarikan sudah disiapkan di dalam kode.** Teksnya: "perlu membayar pajak dan menunggu departemen pajak … 72 jam". Pesan itu masih menyebut **COSCOIN**, nama platform yang sudah diperingatkan sebagai penipuan oleh regulator di Amerika Serikat dan polisi di Inggris.
 - **Klaim "mitra pemerintah Indonesia" tidak didukung bukti apa pun.** Laporan sudah dikirim ke Komdigi dan OJK.
+- **PT-nya memang terdaftar, tetapi itu bukan izin keuangan.** PT Perorangan "THE PALATE GLOBAL" terdaftar di Kementerian Hukum sebagai usaha mikro dengan bidang konsultasi manajemen dan periklanan. Pendaftaran PT bukan izin OJK untuk menghimpun dana masyarakat, dan PT Perorangan bukan cabang perusahaan asing.
 - **Situsnya juga memuat iframe tersembunyi** yang cocok dengan ciri kit peretas iPhone bernama "Coruna". Menurut Google, kit itu dipakai untuk mencuri data keuangan.
 
 ## Langkah sekarang
@@ -29,10 +31,9 @@ Kalau Anda atau keluarga ikut **PG / The Palate Global** (tpg199.com, tpg01.com,
 
 ## Kalau memakai iPhone
 
-1. Buka **Settings → General → About** (Pengaturan → Umum → Mengenai), lalu lihat versi iOS.
-2. Kalau **di bawah iOS 17.4**: segera **update ke versi terbaru** lewat Settings → General → Software Update.
-3. Kalau tidak bisa di-update: aktifkan **Lockdown Mode** (Settings → Privacy & Security → Lockdown Mode).
-4. Setelah itu **ganti PIN dan kata sandi** m-banking, e-wallet, email dan Apple ID. Kalau ada aplikasi dompet kripto, pindahkan asetnya ke dompet baru dari perangkat yang bersih.
+1. **Update ke versi iOS terbaru** yang tersedia untuk iPhone Anda, berapa pun versinya sekarang: Settings → General → Software Update (Pengaturan → Umum → Pembaruan Perangkat Lunak). Rentang yang diketahui disasar kit Coruna adalah iOS 17.2.1 ke bawah, tetapi tidak diketahui exploit mana yang dipakai situs ini, jadi tidak ada versi yang bisa dianggap pasti aman.
+2. Kalau tidak bisa di-update: aktifkan **Lockdown Mode** (Settings → Privacy & Security → Lockdown Mode).
+3. Setelah itu **ganti PIN dan kata sandi** m-banking, e-wallet, email dan Apple ID. Kalau ada aplikasi dompet kripto, pindahkan asetnya ke dompet baru dari perangkat yang bersih.
 
 Kalau memakai **Android**: jangan memasang aplikasi atau "profil" apa pun dari situs PG, dan hapus yang sudah terpasang.
 

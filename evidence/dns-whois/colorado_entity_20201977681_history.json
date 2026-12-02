@@ -1,0 +1,28 @@
+[
+    {
+        "entityid": "20201977681",
+        "transactionid": "20201977681",
+        "historydes": "Form a Profit Corporation",
+        "receiveddate": "2020-11-16T03:23:24.000",
+        "effectivedate": "2020-11-16T03:23:24.000",
+        "name": "TBI Venture"
+    },
+    {
+        "entityid": "20201977681",
+        "transactionid": "20258416321",
+        "historydes": "Statement Curing Delinquency",
+        "comment": "Principal address changed, Change of entity name from TBI Venture, Delinquent April 1, 2022",
+        "receiveddate": "2025-12-30T02:12:17.000",
+        "effectivedate": "2025-12-30T02:12:17.000",
+        "name": "TBI Venture"
+    },
+    {
+        "entityid": "20201977681",
+        "transactionid": "20258416323",
+        "historydes": "Statement of Correction Correcting the Entity Name",
+        "comment": "Correction of entity name",
+        "receiveddate": "2025-12-30T02:14:24.000",
+        "effectivedate": "2025-12-30T02:14:24.000",
+        "name": "The Palate Global Ltd"
+    }
+]

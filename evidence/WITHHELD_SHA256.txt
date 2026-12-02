@@ -1,0 +1,7 @@
+# Files captured on 2026-12-02 and withheld on purpose. Kept with these hashes for law enforcement and the providers handling the reports.
+# Not checked by tools/verify-evidence.sh (the files are not in this repository).
+f937558ae7bf3dc5985925af642cc2f0064c9720c9dee32ccd0aa915b0ef227f  http/tpg199.com_index.html (original; published as http/tpg199.com_index.defanged.html.txt with the iframe URL defanged)
+c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b  tpg199.com/static/js/index.82aae029.js (app bundle)
+282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d  8822102659.sfefsege88.shop/static/35f84f903156092fae6f232cc79fc288.html (loader page)
+04970cd8f266a1f168f502f3da93c9367e973107d2c0f09a523728ee49746466  palateglobal88.com/Buku_Pegangan_Karyawan_PG.pdf (employee handbook, Indonesian, 22 pages)
+13bb5f675a1b1c214f84a3177fe05eb3f5646f5bf2ff904d3889a80a42d58809  palateglobal88.com/PG_Employee_Handbook.pdf (employee handbook, English, 22 pages)

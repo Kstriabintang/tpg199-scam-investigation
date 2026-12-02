@@ -6,7 +6,7 @@
 # Needs: curl, dig (bind-utils / dnsutils), python3
 set -u
 
-DOMAINS="tpg199.com tpg01.com pgapi.vip pgjob.net pg-mr.com thepalateglobal.com pgapp01.vip sfefsege88.shop pgapp.work oursupingyou.cc"
+DOMAINS="tpg199.com tpg01.com pgapi.vip pgjob.net pg-mr.com thepalateglobal.com pgapp01.vip sfefsege88.shop palateglobal88.com pg-palate.com pgapp.work oursupingyou.cc"
 BUNDLE_URL="https://tpg199.com/static/js/index.82aae029.js"
 BUNDLE_SHA="c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b"
 UA="Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
