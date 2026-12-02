@@ -2,7 +2,7 @@
 
 [← back to README](../README.md) · [← infrastructure](infrastructure.md)
 
-The first reports were filed on **2 December 2026**, follow-ups for domains found later on **3 December** (times in WIB, UTC+7) under the investigator's name, with a 10-page evidence PDF and an IOC list attached where the channel allowed. Status is updated as replies arrive.
+The first reports were filed on **2 December 2026**, follow-ups for domains found later on **3 December** (times in WIB, UTC+7) under the investigator's name, with an evidence PDF (10 pages in the first round, the 14-page public report in the follow-ups) and an IOC list attached where the channel allowed. Status is updated as replies arrive.
 
 | Time (WIB) | Channel | What was reported | Result so far |
 |---|---|---|---|
