@@ -1,0 +1,14 @@
+# dig tpg199.com @1.1.1.1  (2026-12-02T13:17:20Z)
+## A
+104.21.24.78
+172.67.218.13
+## AAAA
+2606:4700:3033::ac43:da0d
+2606:4700:3032::6815:184e
+## NS
+woz.ns.cloudflare.com.
+demi.ns.cloudflare.com.
+## MX
+## TXT
+## SOA
+demi.ns.cloudflare.com. dns.cloudflare.com. 2420781774 10000 2400 604800 1800

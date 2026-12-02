@@ -1,0 +1,296 @@
+{
+  "name": "PG / The Palate Global (tpg199.com) investigation",
+  "captured": "2026-12-02",
+  "author": "Ksatria Bintang Samudra",
+  "source": "https://github.com/Kstriabintang/tpg199-scam-investigation",
+  "indicators": [
+    {
+      "indicator": "tpg199.com",
+      "type": "domain",
+      "role": "victim web app (uni-app H5); embeds hidden iframe",
+      "first_seen_utc": "2026-03-13T08:18:11Z",
+      "registrar": "GMO Internet Group (Onamae.com)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "api.tpg199.com",
+      "type": "hostname",
+      "role": "app API (POST /index.php/api/*)",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "tpg01.com",
+      "type": "domain",
+      "role": "byte-identical mirror of tpg199.com; serves /111.png",
+      "first_seen_utc": "2026-03-13T08:18:15Z",
+      "registrar": "GMO Internet Group (Onamae.com)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "api.tpg01.com",
+      "type": "hostname",
+      "role": "API name for the mirror",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "Cloudflare",
+      "confidence": "medium"
+    },
+    {
+      "indicator": "pgapi.vip",
+      "type": "domain",
+      "role": "API hard-coded in packaged app; same backend as api.tpg199.com",
+      "first_seen_utc": "2026-03-13T08:02:29Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "api.pgjob.net",
+      "type": "hostname",
+      "role": "chat WebSocket wss://api.pgjob.net/ws/v2",
+      "first_seen_utc": "2017-01-20T12:56:52Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pg-mr.com",
+      "type": "domain",
+      "role": "'The Palate Global' landing page (ldy_url); Alibaba Mail domain",
+      "first_seen_utc": "2008-10-29T03:17:13Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare; MX mx1/mx2.sg.aliyun.com",
+      "confidence": "high"
+    },
+    {
+      "indicator": "thepalateglobal.com",
+      "type": "domain",
+      "role": "web_url in app config; nginx 404",
+      "first_seen_utc": "2026-01-04T06:13:08Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pgapp01.vip",
+      "type": "domain",
+      "role": "promo video host (www.pgapp01.vip/pg-in.mp4, video_url in index/shouye); same Cloudflare NS pair",
+      "first_seen_utc": "2026-04-03T14:45:51Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "sfefsege88.shop",
+      "type": "domain",
+      "role": "hidden-iframe host; Coruna-like iOS exploit framework; fake Cloudflare gate",
+      "first_seen_utc": "",
+      "registrar": "unknown (registry rate-limited)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "8822102659.sfefsege88.shop",
+      "type": "hostname",
+      "role": "iframe entry /s/8822102659, loader /static/35f84f903156092fae6f232cc79fc288.html, /cf-gate.js, /static/diag-panel",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "Cloudflare 172.67.185.75 104.21.19.62",
+      "confidence": "high"
+    },
+    {
+      "indicator": "www.pgapp.work",
+      "type": "hostname",
+      "role": "fake Google Play install page",
+      "first_seen_utc": "2026-05-30T07:25:01Z",
+      "registrar": "Gname.com",
+      "hosting": "AWS S3 + CloudFront dd6anjpdhrldc.cloudfront.net",
+      "confidence": "high"
+    },
+    {
+      "indicator": "dd6anjpdhrldc.cloudfront.net",
+      "type": "hostname",
+      "role": "CloudFront distribution for www.pgapp.work",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "AWS",
+      "confidence": "high"
+    },
+    {
+      "indicator": "oursupingyou.cc",
+      "type": "domain",
+      "role": "support-chat link (telegram_url), channelId f8d0bb7c-c08b-470c-a086-6b408492c761",
+      "first_seen_utc": "2026-05-09T10:15:23Z",
+      "registrar": "Dominet (HK)",
+      "hosting": "clientHold",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pg1oss.oss-ap-southeast-1.aliyuncs.com",
+      "type": "hostname",
+      "role": "OSS bucket pg1oss: images, avatars, promo posters (referer-locked)",
+      "first_seen_utc": "2026-03-15",
+      "registrar": "",
+      "hosting": "Alibaba Cloud OSS Singapore",
+      "confidence": "high"
+    },
+    {
+      "indicator": "video.gtmarketing01.com",
+      "type": "hostname",
+      "role": "older promo images (2025) referenced in news posts",
+      "first_seen_utc": "2025-03-31",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "medium"
+    },
+    {
+      "indicator": "https://8822102659.sfefsege88.shop/s/8822102659",
+      "type": "url",
+      "role": "hidden iframe src on tpg199.com / tpg01.com",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://8822102659.sfefsege88.shop/static/35f84f903156092fae6f232cc79fc288.html?ch=8822102659&s=tpg199.com",
+      "type": "url",
+      "role": "obfuscated loader page",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://8822102659.sfefsege88.shop/cf-gate.js?v=15",
+      "type": "url",
+      "role": "fake Cloudflare challenge script",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://8822102659.sfefsege88.shop/static/diag-panel",
+      "type": "url",
+      "role": "telemetry endpoint (POST)",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://www.pgapp.work/2723387297/2723387297_content_t2.html?rb=WU9r",
+      "type": "url",
+      "role": "fake Google Play page (app_ios / app_android)",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://www.pgapp01.vip/pg-in.mp4",
+      "type": "url",
+      "role": "promo video (52,137,053 bytes)",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "wss://api.pgjob.net/ws/v2",
+      "type": "url",
+      "role": "chat WebSocket",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "https://oursupingyou.cc/user/index.html?channelId=f8d0bb7c-c08b-470c-a086-6b408492c761",
+      "type": "url",
+      "role": "support chat",
+      "first_seen_utc": "",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b",
+      "type": "sha256",
+      "role": "tpg199.com/static/js/index.82aae029.js (app bundle)",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d",
+      "type": "sha256",
+      "role": "sfefsege88.shop loader page (static/35f84f90…html)",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "320ea902a52194df780e356298c30c47a1ca74c1c8763f657839dcb28fa88188",
+      "type": "sha256",
+      "role": "sfefsege88.shop /cf-gate.js",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "c20a603de1fd7192c4316348b20a3ba51182b2c2388134ef5a37e596e8da7838",
+      "type": "sha256",
+      "role": "sfefsege88.shop /cf-gate.css",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "__UNI__FFB4B97",
+      "type": "app-id",
+      "role": "DCloud uni-app AppID in bundle and analytics beacon",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "Lwgums",
+      "type": "js-global",
+      "role": "globalThis.Lwgums: loader framework global",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "medium"
+    },
+    {
+      "indicator": "__c2frame",
+      "type": "html-id",
+      "role": "id of the hidden iframe",
+      "first_seen_utc": "2026-12-02",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "high"
+    },
+    {
+      "indicator": "20201977681",
+      "type": "company-id",
+      "role": "Colorado entity 'The Palate Global Ltd' named in the scam's material (existence only; involvement unknown)",
+      "first_seen_utc": "2020-11-16",
+      "registrar": "",
+      "hosting": "",
+      "confidence": "low"
+    }
+  ]
+}

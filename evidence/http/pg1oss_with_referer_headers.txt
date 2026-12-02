@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Server: AliyunOSS
+Content-Type: image/jpeg
+x-oss-request-id: 6B102BE8F1D29D32385D63C0
+Last-Modified: Tue, 01 Dec 2026 16:50:11 GMT
+x-oss-server-time: 5

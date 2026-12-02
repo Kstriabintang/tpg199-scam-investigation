@@ -1,0 +1,7 @@
+HTTP/2 200 
+server: AmazonS3
+date: Wed, 02 Dec 2026 14:32:09 GMT
+x-amz-version-id: J0EPSCHfw2KYedayOA7z4RQ8wh1mygvA
+x-cache: Miss from cloudfront
+via: 1.1 657b5910e8e53676d30ab612386e7170.cloudfront.net (CloudFront)
+x-amz-cf-pop: SIN3-P3

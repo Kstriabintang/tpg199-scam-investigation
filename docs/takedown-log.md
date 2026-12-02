@@ -1,0 +1,39 @@
+# Takedown log
+
+[← back to README](../README.md) · [← infrastructure](infrastructure.md)
+
+Every report was filed on **2 December 2026** (times in WIB, UTC+7) under the investigator's name, with a 10-page evidence PDF and an IOC list attached where the channel allowed. Status is updated as replies arrive.
+
+| Time (WIB) | Channel | What was reported | Result so far |
+|---|---|---|---|
+| 20:33 – 20:46 | **Cloudflare** abuse form, ×7 | `tpg199.com`, `tpg01.com`, `pgapi.vip`, `api.pgjob.net`, `pg-mr.com`, `thepalateglobal.com`, `8822102659.sfefsege88.shop` | 7 report IDs; automated reply "could not detect any abusive or malicious content" |
+| 20:43 | **Netcraft** | 10 URLs | automated: 6 "no threats found", 4 "unavailable" |
+| ~20:50 | **Google Safe Browsing**, social engineering ×6 | `tpg199.com`, `tpg01.com`, `pg-mr.com`, `www.pgapp.work`, `pgapi.vip`, `thepalateglobal.com` | "Submission was successful" ×6 |
+| 20:55 | **Komdigi** (Ministry of Communication and Digital Affairs), `aduankonten@` | all domains, Indonesian-language report | delivered |
+| 20:55 | **OJK Satgas PASTI** (illegal investment task force) | the scheme as illegal fund collection | delivered |
+| 20:55 | **GMO Internet** (registrar) | `tpg199.com`, `tpg01.com` | delivered |
+| 20:55 | **Gname** (registrar) | `pgapi.vip`, `pgjob.net`, `pg-mr.com`, `thepalateglobal.com`, `pgapp.work` | delivered |
+| 20:55 | **Alibaba Cloud** | OSS bucket `pg1oss`, Alibaba Mail on `pg-mr.com`, `oursupingyou.cc` | delivered |
+| 20:55 | **AWS Trust & Safety** | S3 + CloudFront `dd6anjpdhrldc` (`www.pgapp.work`) | **2 cases opened** (179621973900092, 179621975100997) |
+| 20:55 | Cloudflare `abusereply@`, ×7 | per-report evidence and reproduction steps | delivered |
+| 21:05 | Netcraft "report an issue" | dispute of the "no threats" result for 5 URLs, with screenshot | submitted for human review |
+| ~21:15 | **Google Safe Browsing, Web Malware** ×4 | iframe loader page, iframe entry URL, `tpg199.com`, `tpg01.com` | "Submission was successful" ×4 |
+| ~21:18 | **Netcraft**, malware | 5 URLs incl. loader page and `cf-gate.js` | submitted (`xGnIVHX77wbgYU7tlWnhq9E7vT0GI6xX`) |
+| pending | Cloudflare `abusereply@` | malware + Cloudflare impersonation evidence for `sfefsege88.shop` | prepared |
+| pending | Gname + Cloudflare | `pgapp01.vip` (promo video host, found after the first round) | to be reported |
+| pending | `.shop` registrar | `sfefsege88.shop` | registry lookup was rate-limited |
+
+Status checks on 2 December 21:10 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
+
+## Why the scanners said "no threats found"
+
+Netcraft and Cloudflare's first replies were automated and negative. That was expected, and partly avoidable:
+
+1. **Wrong detector.** URL scanners are built for credential phishing (a copy of a real bank's login page) and malware downloads. PG uses its own invented brand and asks for money, not passwords, so nothing matches.
+2. **Nothing to see in the HTML.** The page is an empty app shell; the incriminating text is inside a JavaScript bundle, and the payment screens only appear after registration. Crawlers do not register.
+3. **Unhelpful URLs (my mistake).** Four of the submitted URLs answer a plain `GET` with nothing useful: `pgapi.vip/index.php/api/` and `thepalateglobal.com` return 404, `wss://api.pgjob.net/ws/v2` is a WebSocket, and the OSS bucket refuses requests without a `Referer`. To a scanner they look dead.
+4. **Cloaking.** The iframe host returns an empty body to plain requests and serves its loader only to a browser-like request chain.
+
+What worked better: reporting the hidden iframe as **malware**, giving scanners URLs that return content, writing reproduction steps a human can follow in two minutes, and going to the parties who can act without a classifier: **registrars**, **hosting providers**, and Indonesia's **Komdigi** and **OJK**.
+
+Next: [methodology →](methodology.md)

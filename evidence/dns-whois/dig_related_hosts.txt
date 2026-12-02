@@ -1,0 +1,22 @@
+# dig, 2026-12-02T14:32Z
+## mail.pg-mr.com
+mail.sg.aliyun.com.
+alimail-access-agent-ay29sg.aliyuncs.com.
+alimail-access-agent-ay29sg.aliyuncs.com.gds.alibabadns.com.
+47.246.165.52
+47.246.110.147
+## MX pg-mr.com
+## TXT pg-mr.com
+## NS sfefsege88.shop
+## 8822102659.sfefsege88.shop
+104.21.19.62
+172.67.185.75
+## www.pgapp.work
+dd6anjpdhrldc.cloudfront.net.
+13.35.163.76
+13.35.163.121
+13.35.163.69
+13.35.163.96
+## api.tpg01.com
+172.67.211.51
+104.21.61.144

@@ -1,0 +1,14 @@
+# dig pgapi.vip @1.1.1.1  (2026-12-02T13:17:20Z)
+## A
+104.21.13.130
+172.67.200.24
+## AAAA
+2606:4700:3030::ac43:c818
+2606:4700:3036::6815:d82
+## NS
+demi.ns.cloudflare.com.
+woz.ns.cloudflare.com.
+## MX
+## TXT
+## SOA
+demi.ns.cloudflare.com. dns.cloudflare.com. 2419372640 10000 2400 604800 1800

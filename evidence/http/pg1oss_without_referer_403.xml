@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error>
+  <Code>AccessDenied</Code>
+  <Message>You are denied by bucket referer policy.</Message>
+  <RequestId>6B102BE88211433936AC0FA4</RequestId>
+  <HostId>pg1oss.oss-ap-southeast-1.aliyuncs.com</HostId>
+  <BucketName>pg1oss</BucketName>
+  <EC>0003-00000501</EC>
+  <RecommendDoc>https://api.alibabacloud.com/troubleshoot?q=0003-00000501</RecommendDoc>
+</Error>

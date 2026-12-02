@@ -1,0 +1,33 @@
+indicator,type,role,first_seen_utc,registrar,hosting,confidence
+tpg199.com,domain,victim web app (uni-app H5); embeds hidden iframe,2026-03-13T08:18:11Z,GMO Internet Group (Onamae.com),Cloudflare,high
+api.tpg199.com,hostname,app API (POST /index.php/api/*),,,Cloudflare,high
+tpg01.com,domain,byte-identical mirror of tpg199.com; serves /111.png,2026-03-13T08:18:15Z,GMO Internet Group (Onamae.com),Cloudflare,high
+api.tpg01.com,hostname,API name for the mirror,,,Cloudflare,medium
+pgapi.vip,domain,API hard-coded in packaged app; same backend as api.tpg199.com,2026-03-13T08:02:29Z,Gname.com,Cloudflare,high
+api.pgjob.net,hostname,chat WebSocket wss://api.pgjob.net/ws/v2,2017-01-20T12:56:52Z,Gname.com,Cloudflare,high
+pg-mr.com,domain,'The Palate Global' landing page (ldy_url); Alibaba Mail domain,2008-10-29T03:17:13Z,Gname.com,Cloudflare; MX mx1/mx2.sg.aliyun.com,high
+thepalateglobal.com,domain,web_url in app config; nginx 404,2026-01-04T06:13:08Z,Gname.com,Cloudflare,high
+pgapp01.vip,domain,"promo video host (www.pgapp01.vip/pg-in.mp4, video_url in index/shouye); same Cloudflare NS pair",2026-04-03T14:45:51Z,Gname.com,Cloudflare,high
+sfefsege88.shop,domain,hidden-iframe host; Coruna-like iOS exploit framework; fake Cloudflare gate,,unknown (registry rate-limited),Cloudflare,high
+8822102659.sfefsege88.shop,hostname,"iframe entry /s/8822102659, loader /static/35f84f903156092fae6f232cc79fc288.html, /cf-gate.js, /static/diag-panel",,,Cloudflare 172.67.185.75 104.21.19.62,high
+www.pgapp.work,hostname,fake Google Play install page,2026-05-30T07:25:01Z,Gname.com,AWS S3 + CloudFront dd6anjpdhrldc.cloudfront.net,high
+dd6anjpdhrldc.cloudfront.net,hostname,CloudFront distribution for www.pgapp.work,,,AWS,high
+oursupingyou.cc,domain,"support-chat link (telegram_url), channelId f8d0bb7c-c08b-470c-a086-6b408492c761",2026-05-09T10:15:23Z,Dominet (HK),clientHold,high
+pg1oss.oss-ap-southeast-1.aliyuncs.com,hostname,"OSS bucket pg1oss: images, avatars, promo posters (referer-locked)",2026-03-15,,Alibaba Cloud OSS Singapore,high
+video.gtmarketing01.com,hostname,older promo images (2025) referenced in news posts,2025-03-31,,,medium
+https://8822102659.sfefsege88.shop/s/8822102659,url,hidden iframe src on tpg199.com / tpg01.com,,,,high
+https://8822102659.sfefsege88.shop/static/35f84f903156092fae6f232cc79fc288.html?ch=8822102659&s=tpg199.com,url,obfuscated loader page,,,,high
+https://8822102659.sfefsege88.shop/cf-gate.js?v=15,url,fake Cloudflare challenge script,,,,high
+https://8822102659.sfefsege88.shop/static/diag-panel,url,telemetry endpoint (POST),,,,high
+https://www.pgapp.work/2723387297/2723387297_content_t2.html?rb=WU9r,url,fake Google Play page (app_ios / app_android),,,,high
+https://www.pgapp01.vip/pg-in.mp4,url,"promo video (52,137,053 bytes)",,,,high
+wss://api.pgjob.net/ws/v2,url,chat WebSocket,,,,high
+https://oursupingyou.cc/user/index.html?channelId=f8d0bb7c-c08b-470c-a086-6b408492c761,url,support chat,,,,high
+c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b,sha256,tpg199.com/static/js/index.82aae029.js (app bundle),2026-12-02,,,high
+282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d,sha256,sfefsege88.shop loader page (static/35f84f90…html),2026-12-02,,,high
+320ea902a52194df780e356298c30c47a1ca74c1c8763f657839dcb28fa88188,sha256,sfefsege88.shop /cf-gate.js,2026-12-02,,,high
+c20a603de1fd7192c4316348b20a3ba51182b2c2388134ef5a37e596e8da7838,sha256,sfefsege88.shop /cf-gate.css,2026-12-02,,,high
+__UNI__FFB4B97,app-id,DCloud uni-app AppID in bundle and analytics beacon,2026-12-02,,,high
+Lwgums,js-global,globalThis.Lwgums: loader framework global,2026-12-02,,,medium
+__c2frame,html-id,id of the hidden iframe,2026-12-02,,,high
+20201977681,company-id,Colorado entity 'The Palate Global Ltd' named in the scam's material (existence only; involvement unknown),2020-11-16,,,low
