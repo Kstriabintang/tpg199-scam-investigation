@@ -2,7 +2,7 @@
 
 [← back to README](../README.md) · [← infrastructure](infrastructure.md)
 
-Every report was filed on **2 December 2026** (times in WIB, UTC+7) under the investigator's name, with a 10-page evidence PDF and an IOC list attached where the channel allowed. Status is updated as replies arrive.
+The first reports were filed on **2 December 2026**, follow-ups for domains found later on **3 December** (times in WIB, UTC+7) under the investigator's name, with a 10-page evidence PDF and an IOC list attached where the channel allowed. Status is updated as replies arrive.
 
 | Time (WIB) | Channel | What was reported | Result so far |
 |---|---|---|---|
@@ -23,12 +23,16 @@ Every report was filed on **2 December 2026** (times in WIB, UTC+7) under the in
 | ~22:05 | **Gname**, follow-up | `pgapp01.vip` (promo video host, found after the first round) + exploit-framework escalation, public report attached | delivered |
 | ~21:59 | **Cloudflare** abuse form | `www.pgapp01.vip` | report ID ef7e9987a94fdd74, confirmation received |
 | 22:04 | Netcraft "report an issue" | dispute of the automated "no threats found" on the malware submission (5 URLs), with reproduction steps | submitted for human review |
-| pending | **Gname**, second follow-up | `sfefsege88.shop` (registrar identified later via GMO Registry RDAP: Gname, registered 2026-10-19) and `atrclll.net` | draft prepared |
-| pending | **GMO** (`palateglobal88.com`, `pg-appa.com`), **Name SRS AB** (`pg-palate.com`), **Cosmotown** (`pg-palateglobal.com`), Cloudflare; Telegram and WhatsApp in-app reports | domains and channels found after the first round | drafts prepared |
+| 3 Dec 00:44 | **Gname**, second follow-up | `sfefsege88.shop` (registrar identified later via GMO Registry RDAP: Gname, registered 2026-10-19) and `atrclll.net` | delivered |
+| 3 Dec 00:44 | **GMO**, follow-up | `palateglobal88.com`, `pg-appa.com` | delivered |
+| 3 Dec 00:44 | **Name SRS AB** (registrar) | `pg-palate.com` | delivered |
+| 3 Dec 00:44 | **Cosmotown** (registrar) | `pg-palateglobal.com` | delivered |
+| 3 Dec 00:44 | **Telegram** (`abuse@`) | `t.me/THE_PALATE_GLOBAL` | delivered |
+| pending | Cloudflare (new hostnames); Telegram and WhatsApp in-app reports | hostnames and channels found after the first round | not yet filed |
 
 Observed on 3 December: `tpg120.com`, a sibling site found later and not in these reports, already had registry status clientHold (last registry update 1 December 05:31 UTC, before the first report). The reason is not public; it is noted here so that it is not mistaken for a result of these reports.
 
-All 15 report e-mails were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
+All 15 report e-mails of 2 December and the 5 follow-ups of 3 December were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
 
 ## Why the scanners said "no threats found"
 
