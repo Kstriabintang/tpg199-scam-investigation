@@ -114,7 +114,7 @@ Zero size, positioned off-screen, loaded before the app. In a mobile browser it 
 
 ### The loader page
 
-SHA-256 `282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d` (59,912 bytes). Two parts:
+SHA-256 `282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d` (59,912 bytes), as captured on 2 December; the page differs between fetches (a second copy, stored by the Wayback Machine on 2 December, is 60,279 bytes with the same markers), so match on the path and markers, not on this hash. Two parts:
 
 **a) A readable telemetry layer** ("Hermes 上报层 / 诊断面板", Hermes reporting layer / diagnostic panel). With Chinese comments, it:
 

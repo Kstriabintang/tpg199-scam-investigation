@@ -322,11 +322,11 @@
     {
       "indicator": "282768af270f926c1d1cf068352837079eeed7ac5f3240769abd6dd928a6259d",
       "type": "sha256",
-      "role": "sfefsege88.shop loader page (static/35f84f90…html)",
+      "role": "sfefsege88.shop loader page (static/35f84f90…html) as captured 2026-12-02; the page varies between fetches (another copy: 60,279 bytes), so match on path and markers",
       "first_seen_utc": "2026-12-02",
       "registrar": "",
       "hosting": "",
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "indicator": "320ea902a52194df780e356298c30c47a1ca74c1c8763f657839dcb28fa88188",
