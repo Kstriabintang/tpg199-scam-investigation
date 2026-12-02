@@ -19,13 +19,14 @@ One question: is `tpg199.com` a scam, and who hosts it, so that the right partie
 | Literature | Google GTIG and cside write-ups on Coruna | [comparison](technical-analysis.md#comparison-with-coruna) |
 | Company registers | Colorado open data (entity record and transaction history); Indonesia's Ministry of Law AHU e-service, for the decree the scheme itself publishes | company-level facts in [scheme](scheme.md#how-it-looks-legitimate) |
 | Employee handbook | two PDFs linked from `pg-palate.com`, read as rendered page images, never opened in a reader with scripts enabled; withheld, hashes in [`evidence/WITHHELD_SHA256.txt`](../evidence/WITHHELD_SHA256.txt) | guarantee table in [scheme](scheme.md#grades-and-rewards) |
+| Third-party records | urlscan.io public search API and public result pages (summary and screenshot only; result JSON needs a login and was not read); Wayback Machine availability API and CDX; Wayback "Save Page Now" for the scheme's public URLs | [independent records](infrastructure.md#independent-records) |
 | Integrity | SHA-256 of every captured file, UTC capture times | [`evidence/SHA256SUMS.txt`](../evidence/SHA256SUMS.txt) |
 
 ## What was not done
 
 - No account was registered and no login, top-up or form submission was made on the scam's services.
 - No port scanning, directory brute-forcing, vulnerability testing or load of any kind.
-- The iframe loader was not executed, and its exploit stages were not requested.
+- The iframe loader was not executed, and its exploit stages were not requested. One side effect is noted: saving `tpg199.com` to the Wayback Machine made the archive's own browser load the page, and the archive stored the loader page ([details](infrastructure.md#wayback-machine-snapshots)).
 - No attempt was made to identify individuals behind the operation beyond checking the scheme's own published registration documents against public registers. Names found there are redacted.
 
 ## Redaction policy
@@ -44,6 +45,7 @@ One question: is `tpg199.com` a scam, and who hosts it, so that the right partie
 
 - The web/API origin behind Cloudflare is unknown.
 - `sfefsege88.shop` registration data was rate-limited on 2 December and read later the same day from the GMO Registry RDAP (Gname, registered 2026-10-19).
+- The link between the sibling sites and `sfefsege88.shop` rests on urlscan's search index and screenshots; the scans' request lists were not read.
 - The Coruna link is a **match to published descriptions**, not a sample-to-sample comparison and not proof of any infection.
 - Promises, prices and events change daily; the captures are a snapshot of 2 December 2026.
 - The Colorado register shows a dormant entity renamed to the brand in December 2025; who filed that is not on the public record.

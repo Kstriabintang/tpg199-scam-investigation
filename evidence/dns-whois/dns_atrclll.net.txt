@@ -1,0 +1,7 @@
+# dig 2026-12-02T17:14Z
+## NS
+woz.ns.cloudflare.com.
+demi.ns.cloudflare.com.
+## A
+172.67.156.218
+104.21.8.51

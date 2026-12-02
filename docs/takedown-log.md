@@ -23,8 +23,10 @@ Every report was filed on **2 December 2026** (times in WIB, UTC+7) under the in
 | ~22:05 | **Gname**, follow-up | `pgapp01.vip` (promo video host, found after the first round) + exploit-framework escalation, public report attached | delivered |
 | ~21:59 | **Cloudflare** abuse form | `www.pgapp01.vip` | report ID ef7e9987a94fdd74, confirmation received |
 | 22:04 | Netcraft "report an issue" | dispute of the automated "no threats found" on the malware submission (5 URLs), with reproduction steps | submitted for human review |
-| pending | **Gname**, second follow-up | `sfefsege88.shop` (registrar identified later via GMO Registry RDAP: Gname, registered 2026-10-19) | draft prepared |
-| pending | GMO (`palateglobal88.com`), Name SRS AB (`pg-palate.com`), Cloudflare; Telegram and WhatsApp in-app reports | `pg-palate.com`, `palateglobal88.com`, `t.me/THE_PALATE_GLOBAL`, WhatsApp channel (found after the first round) | not yet filed |
+| pending | **Gname**, second follow-up | `sfefsege88.shop` (registrar identified later via GMO Registry RDAP: Gname, registered 2026-10-19) and `atrclll.net` | draft prepared |
+| pending | **GMO** (`palateglobal88.com`, `pg-appa.com`), **Name SRS AB** (`pg-palate.com`), **Cosmotown** (`pg-palateglobal.com`), Cloudflare; Telegram and WhatsApp in-app reports | domains and channels found after the first round | drafts prepared |
+
+Observed on 3 December: `tpg120.com`, a sibling site found later and not in these reports, already had registry status clientHold (last registry update 1 December 05:31 UTC, before the first report). The reason is not public; it is noted here so that it is not mistaken for a result of these reports.
 
 All 15 report e-mails were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
 

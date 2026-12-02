@@ -1,6 +1,6 @@
 {
   "name": "PG / The Palate Global (tpg199.com) investigation",
-  "captured": "2026-12-02",
+  "captured": "2026-12-02 (sibling domains added 2026-12-03)",
   "author": "Ksatria Bintang Samudra",
   "source": "https://github.com/Kstriabintang/tpg199-scam-investigation",
   "indicators": [
@@ -120,6 +120,42 @@
       "registrar": "Name SRS AB",
       "hosting": "Cloudflare",
       "confidence": "high"
+    },
+    {
+      "indicator": "tpg120.com",
+      "type": "domain",
+      "role": "sibling PG site (register page per urlscan.io scan 01a1fe61); registered 2 s before tpg199.com; registry clientHold by 2026-12-01",
+      "first_seen_utc": "2026-03-13T08:18:09Z",
+      "registrar": "GMO Internet Group (Onamae.com)",
+      "hosting": "Cloudflare (no DNS answer on 2026-12-02T17:14Z)",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pg-palateglobal.com",
+      "type": "domain",
+      "role": "sibling PG site (urlscan.io scan 01a1fd6d); same Cloudflare NS pair",
+      "first_seen_utc": "2026-09-23T05:32:19Z",
+      "registrar": "TuringSign Inc. (Cosmotown)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "pg-appa.com",
+      "type": "domain",
+      "role": "sibling PG site on invite-code paths (urlscan.io scans 01a21b37, 01a22567, 01a22569); same Cloudflare NS pair",
+      "first_seen_utc": "2026-11-22T11:13:21Z",
+      "registrar": "GMO Internet Group (Onamae.com)",
+      "hosting": "Cloudflare",
+      "confidence": "high"
+    },
+    {
+      "indicator": "atrclll.net",
+      "type": "domain",
+      "role": "differently branded ('ATR') register page indexed by urlscan.io under sfefsege88.shop (scan 01a22d45); same Cloudflare NS pair; link to PG not established",
+      "first_seen_utc": "2026-10-23T06:31:44Z",
+      "registrar": "Gname.com",
+      "hosting": "Cloudflare",
+      "confidence": "medium"
     },
     {
       "indicator": "www.pgapp.work",

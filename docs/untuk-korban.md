@@ -2,7 +2,7 @@
 
 [← kembali ke README](../README.md)
 
-Kalau Anda atau keluarga ikut **PG / The Palate Global** (tpg199.com, tpg01.com, atau aplikasi "PG" dari pgapp.work), halaman ini untuk Anda. Ikut bukan berarti bodoh. Skema ini sengaja dibuat meyakinkan, dan biasanya datang lewat orang yang kita percaya.
+Kalau Anda atau keluarga ikut **PG / The Palate Global** (tpg199.com, tpg01.com, situs saudaranya seperti pg-appa.com dan pg-palateglobal.com, atau aplikasi "PG" dari pgapp.work), halaman ini untuk Anda. Ikut bukan berarti bodoh. Skema ini sengaja dibuat meyakinkan, dan biasanya datang lewat orang yang kita percaya.
 
 ## Apa yang sebenarnya terjadi
 

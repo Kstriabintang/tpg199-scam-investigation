@@ -1,0 +1,19 @@
+# Wayback Machine (web.archive.org). Rows marked "investigator" were made with Save Page Now on 2026-12-02 17:16-17:25 UTC (3 Dec 00:16-00:25 WIB);
+# rows marked "earlier" already existed (found through the CDX API on the same night). Open a snapshot at https://web.archive.org/web/<timestamp>/<url>.
+# Snapshots of tpg199.com, tpg01.com, pg-palateglobal.com and atrclll.net may keep the hidden iframe; the archive also stored the iframe loader page. Do not open them on an iPhone.
+timestamp	url	made_by	note
+20261202171645	https://tpg199.com/	investigator	app shell; keeps the hidden iframe tag
+20261202171646	(iframe loader page on sfefsege88.shop)	investigator	stored by the archive while loading tpg199.com; 60279 bytes; not linked
+20261202171753	https://tpg199.com/static/js/index.82aae029.js	investigator	app bundle (withheld in this repo)
+20261202171833	https://tpg01.com/	investigator	mirror app shell
+20261202171920	https://pg-mr.com/	investigator	"company" landing page (the archive also holds captures from 2008-2021, before the current use)
+20261202172004	https://www.pg-palate.com/	investigator	handbook page
+20261202172046	https://palateglobal88.com/Buku_Pegangan_Karyawan_PG.pdf	investigator	handbook PDF (names individuals; withheld here)
+20261202172123	https://palateglobal88.com/PG_Employee_Handbook.pdf	investigator	handbook PDF (names individuals; withheld here)
+20261202172204	https://www.pgapp.work/2723387297/2723387297_content_t2.html?rb=WU9r	investigator	fake Google Play page
+20261202172320	https://pg-palateglobal.com/	investigator	sibling site
+20261202172416	https://atrclll.net/	investigator	differently branded register page
+-	https://pg-appa.com/	investigator	not saved: the archive answered HTTP 520 twice
+20260923081729	http://pg-palateglobal.com/	earlier	registration day (domain created 05:32:19 UTC)
+20261023115520	https://atrclll.net/	earlier	registration day (domain created 06:31:44 UTC)
+20261122113458	https://pg-appa.com/	earlier	registration day (domain created 11:13:21 UTC)

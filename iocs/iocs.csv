@@ -12,6 +12,10 @@ sfefsege88.shop,domain,hidden-iframe host; Coruna-like iOS exploit framework; fa
 8822102659.sfefsege88.shop,hostname,"iframe entry /s/8822102659, loader /static/35f84f903156092fae6f232cc79fc288.html, /cf-gate.js, /static/diag-panel",,,Cloudflare 172.67.185.75 104.21.19.62,high
 palateglobal88.com,domain,serves the 'employee handbook' PDFs; same Cloudflare NS pair,2026-03-13T08:18:13Z,GMO Internet Group (Onamae.com),Cloudflare,high
 pg-palate.com,domain,"'PG Employee Handbook' page (QR target in the 'Regarding PG' poster); links to handbook PDFs, Telegram, WhatsApp channel",2026-04-14T10:27:14Z,Name SRS AB,Cloudflare,high
+tpg120.com,domain,sibling PG site (register page per urlscan.io scan 01a1fe61); registered 2 s before tpg199.com; registry clientHold by 2026-12-01,2026-03-13T08:18:09Z,GMO Internet Group (Onamae.com),Cloudflare (no DNS answer on 2026-12-02T17:14Z),high
+pg-palateglobal.com,domain,sibling PG site (urlscan.io scan 01a1fd6d); same Cloudflare NS pair,2026-09-23T05:32:19Z,TuringSign Inc. (Cosmotown),Cloudflare,high
+pg-appa.com,domain,"sibling PG site on invite-code paths (urlscan.io scans 01a21b37, 01a22567, 01a22569); same Cloudflare NS pair",2026-11-22T11:13:21Z,GMO Internet Group (Onamae.com),Cloudflare,high
+atrclll.net,domain,differently branded ('ATR') register page indexed by urlscan.io under sfefsege88.shop (scan 01a22d45); same Cloudflare NS pair; link to PG not established,2026-10-23T06:31:44Z,Gname.com,Cloudflare,medium
 www.pgapp.work,hostname,fake Google Play install page,2026-05-30T07:25:01Z,Gname.com,AWS S3 + CloudFront dd6anjpdhrldc.cloudfront.net,high
 dd6anjpdhrldc.cloudfront.net,hostname,CloudFront distribution for www.pgapp.work,,,AWS,high
 oursupingyou.cc,domain,"support-chat link (telegram_url), channelId f8d0bb7c-c08b-470c-a086-6b408492c761",2026-05-09T10:15:23Z,Dominet (HK),clientHold,high

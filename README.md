@@ -34,8 +34,8 @@
 - **The app gives itself away.** Its own code holds the pay-to-join message, a leftover "your withdrawal is waiting for the tax office, 72 hours" notice from **COSCOIN**, a crypto platform against which Washington State's securities regulator issued a Statement of Charges alleging securities fraud in January 2024 (the document quotes the same notice almost word for word), a "Pajak" (tax) line on withdrawals, Indian IFSC + USDT-TRC20 payout fields, and a Thai baht exchange rate in the API. One kit, reused across countries.
 - **Its social proof is generated.** The public API returns **205 "referral reward" announcements in a fixed order**: the first 119 cycle through the same six grades (FE1 → JR2 → FE3 → JR3 → FE2 → JR1) without a single break, the next 80 repeat it without JR1, and none has a date or time. FE1, FE2 and FE3 appear exactly 36 times each, although FE3 needs a Rp 81.880.000 deposit.
 - **It also targets the visitor's phone.** Every page load embeds a **hidden 0×0 iframe** to `sfefsege88.shop`. That iframe serves an obfuscated framework that **matches Google GTIG's published description of the "Coruna" iOS exploit kit** (used, per GTIG, by UNC6691, a financially motivated actor operating from China, to steal financial information), wrapped in a telemetry layer whose Chinese comments talk about a **"chain decryptor"**. It also ships a **fake Cloudflare "Verify you are human" page**.
-- **Infrastructure.** 10 domains sit on the same Cloudflare nameserver pair (`demi`/`woz`), a strong sign of a single account; images sit in an **Alibaba Cloud OSS** bucket in Singapore, recruitment mail on **Alibaba Mail**, and a **fake Google Play page** on **Amazon S3 + CloudFront**. `tpg199.com`, `palateglobal88.com` (which hosts the "employee handbook") and the mirror `tpg01.com` were registered **within 4 seconds**.
-- **Status.** Reported on 2 December 2026 to Indonesia's Komdigi and OJK, the registrars (GMO Internet, Gname), Cloudflare, AWS, Alibaba Cloud, Google Safe Browsing and Netcraft. See the [takedown log](docs/takedown-log.md).
+- **Infrastructure.** 14 domains sit on the same Cloudflare nameserver pair (`demi`/`woz`), a strong sign of a single account; images sit in an **Alibaba Cloud OSS** bucket in Singapore, recruitment mail on **Alibaba Mail**, and a **fake Google Play page** on **Amazon S3 + CloudFront**. `tpg120.com` (a sibling PG site), `tpg199.com`, `palateglobal88.com` (which hosts the "employee handbook") and the mirror `tpg01.com` were registered **within 6 seconds**. Other people's public urlscan.io scans (21–30 November) recorded more sibling sites, which urlscan indexes under the iframe host.
+- **Status.** Reported on 2 December 2026 to Indonesia's Komdigi and OJK, the registrars (GMO Internet, Gname), Cloudflare, AWS, Alibaba Cloud, Google Safe Browsing and Netcraft. See the [takedown log](docs/takedown-log.md). Its public pages were saved to the Wayback Machine the same night ([snapshots](docs/infrastructure.md#wayback-machine-snapshots)).
 
 > [!WARNING]
 > **If you or a relative uses PG on an iPhone:** iOS **17.2.1 and older** is the published target range of the Coruna kit. **Update to the newest iOS your iPhone offers, whatever version you have now**; if you cannot, turn on **Lockdown Mode** (Google reports that the kit stops when it detects it). Then change your banking and e-wallet passwords. Which exploits this particular build serves is unknown, so no iOS version is presented here as safe. Panduan Bahasa Indonesia: [docs/untuk-korban.md](docs/untuk-korban.md).
@@ -52,9 +52,10 @@
 | 4 | 205 "referral reward" notices in a fixed grade rotation, with equal counts and no timestamps: generated social proof | [API card](docs/img/inspect/05-social-proof.png) |
 | 5 | Hidden 0×0 iframe on every page → Coruna-like iOS exploit framework + fake Cloudflare challenge | [view-source](docs/img/screens/07-view-source-hidden-iframe.png) · [loader card](docs/img/inspect/07-loader.png) · [trait table](docs/img/inspect/08-coruna-traits.png) |
 | 6 | Borrowed legitimacy: "partner of the Indonesian government", a fake Google Play page, a wall of real food-platform logos, a dormant Colorado company renamed to the brand in December 2025, and a real Indonesian micro company registered for consulting and advertising, not finance | [screens](#the-app-as-a-visitor-sees-it) · [legitimacy](docs/scheme.md#how-it-looks-legitimate) |
-| 7 | One operator: 10 domains on one Cloudflare nameserver pair, `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
+| 7 | One operator: 14 domains on one Cloudflare nameserver pair, `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
 | 8 | Older than the domain: backend content dates back to **January 2025**; the current domains were registered in **March 2026** | [timeline](#timeline) |
 | 9 | The scheme's own handbook promises a JR3 member Rp 135.000 a day and Rp 49.275.000 a year on a Rp 4.560.000 deposit (on its own figures, 10.8 times the deposit a year) | [handbook table](docs/img/promo-public/handbook-p11-guarantee-table.jpg) · [grades](docs/scheme.md#grades-and-rewards) |
+| 10 | Others recorded it first: seven public urlscan.io scans by other submitters (21–30 Nov 2026) of PG sibling sites, all indexed by urlscan under the iframe host `sfefsege88.shop`; one sibling, `tpg120.com`, was registered 2 seconds before `tpg199.com` | [independent records](docs/infrastructure.md#independent-records) |
 
 ---
 
@@ -142,6 +143,7 @@ flowchart TB
         PV["www.pgapp01.vip<br/>promo video"]
         IF["8822102659.sfefsege88.shop<br/>hidden iframe · exploit framework<br/>fake Cloudflare gate"]
         HB["pg-palate.com → palateglobal88.com<br/>'employee handbook' PDFs"]
+        SIB["sibling sites in others' urlscan.io scans<br/>tpg120.com (clientHold) · pg-appa.com<br/>pg-palateglobal.com · atrclll.net ('ATR')"]
     end
     HB --> TG["Telegram channel THE_PALATE_GLOBAL<br/>WhatsApp channel"]
     T1 --> API
@@ -149,6 +151,7 @@ flowchart TB
     T1 --> PV
     T1 -. "hidden 0×0 iframe" .-> IF
     T2 -. "hidden 0×0 iframe" .-> IF
+    SIB -. "indexed under the iframe host (urlscan)" .-> IF
     T1 --> OSS["Alibaba Cloud OSS · Singapore<br/>bucket pg1oss<br/>(referer-locked)"]
     T1 --> PLAY["www.pgapp.work<br/>fake Google Play page<br/>Amazon S3 + CloudFront"]
     T1 --> CS["oursupingyou.cc<br/>support chat<br/>(already clientHold)"]
@@ -166,10 +169,14 @@ flowchart TB
 | `pgjob.net` | chat WebSocket | 2017-01-20 (aged domain) | Gname | Cloudflare |
 | `pg-mr.com` | "company" landing, mail | 2008-10-29 (aged domain) | Gname | Cloudflare · Alibaba Mail SG |
 | `thepalateglobal.com` | "official website" in config | 2026-01-04 | Gname | Cloudflare (nginx 404) |
-| `pgapp01.vip` | promo video (`video_url` on the home feed) | 2026-04-03 | Gname | Cloudflare |
+| `pgapp01.vip` | promo video (`video_url` on the home feed); the app itself on invite-code paths (urlscan.io) | 2026-04-03 | Gname | Cloudflare |
 | `sfefsege88.shop` | hidden iframe, exploit framework | 2026-10-19 13:38:24 | Gname | Cloudflare |
 | `palateglobal88.com` | serves the "employee handbook" PDFs | 2026-03-13 08:18:13 | GMO Internet (Onamae.com) | Cloudflare |
 | `pg-palate.com` | handbook page; links to the PDFs, a Telegram and a WhatsApp channel | 2026-04-14 10:27:14 | Name SRS AB | Cloudflare |
+| `tpg120.com` | sibling PG site (register page, per urlscan.io) | 2026-03-13 08:18:09 | GMO Internet (Onamae.com) | registry status clientHold by 1 Dec 2026 (reason not public) |
+| `pg-palateglobal.com` | sibling PG site (per urlscan.io) | 2026-09-23 05:32:19 | Cosmotown | Cloudflare |
+| `pg-appa.com` | sibling PG site on invite-code paths (per urlscan.io) | 2026-11-22 11:13:21 | GMO Internet (Onamae.com) | Cloudflare |
+| `atrclll.net` | differently branded ("ATR") register page; same nameserver pair (per urlscan.io) | 2026-10-23 06:31:44 | Gname | Cloudflare |
 | `pgapp.work` | fake Google Play install page | 2026-05-30 | Gname | AWS S3 + CloudFront |
 | `oursupingyou.cc` | support chat link | 2026-05-09 | Dominet (HK) | suspended (clientHold) |
 | `pg1oss.oss-ap-southeast-1.aliyuncs.com` | images, promo material | — | — | Alibaba Cloud OSS |
@@ -189,18 +196,24 @@ The web and API origin servers stay hidden behind Cloudflare: no unproxied subdo
 | 2025-12-30 | Two online filings, two minutes apart: delinquency cured, principal address changed, name corrected to **"The Palate Global Ltd"** | Colorado open data |
 | 2026-01-04 | `thepalateglobal.com` registered | WHOIS |
 | 2026-03-13 08:02 | `pgapi.vip` registered | WHOIS |
-| 2026-03-13 08:18 | `tpg199.com` (:11), `palateglobal88.com` (:13) and `tpg01.com` (:15) registered | WHOIS |
+| 2026-03-13 08:18 | `tpg120.com` (:09), `tpg199.com` (:11), `palateglobal88.com` (:13) and `tpg01.com` (:15) registered | WHOIS |
 | 2026-04-03 | `pgapp01.vip` (promo video host) registered | WHOIS |
 | 2026-04-08 | Indonesian PT Perorangan "THE PALATE GLOBAL" registered (decree confirmed on the Ministry of Law's AHU e-service) | AHU |
 | 2026-04-14 | `pg-palate.com` (handbook page) registered | WHOIS |
 | 2026-05-30 | `pgapp.work` (fake Play page) registered | WHOIS |
 | 2026-07-20 | Handbook PDF last modified | HTTP `Last-Modified` |
+| 2026-09-23 | `pg-palateglobal.com` (sibling site) registered | WHOIS |
 | 2026-09-27 | Press release distributed by the wire service GlobePRwire names `pg-mr.com` as the company site | [FinancialContent](https://www.financialcontent.com/article/globeprwire-2026-9-27-the-palate-global-advances-the-development-of-a-digital-dining-information-system) |
 | 2026-10-05 | "Hard limit" rule dated in the iframe loader's comments (two weeks before the iframe host was registered) | loader source |
 | 2026-10-19 | `sfefsege88.shop` (iframe host) registered | registry RDAP |
+| 2026-10-23 | `atrclll.net` (differently branded register page, same nameserver pair) registered | WHOIS |
+| 2026-11-21 – 30 | Seven public urlscan.io scans by other submitters of PG sibling sites and `atrclll.net`, indexed by urlscan under `sfefsege88.shop` | [urlscan.io](docs/infrastructure.md#independent-records) |
+| 2026-11-22 | `pg-appa.com` (sibling site) registered | WHOIS |
 | 2026-11-23 / 24 | "Building Blessings" and "Special Benefits" events published | `Login/rules` API |
+| 2026-12-01 05:31 | Last registry update of `tpg120.com`; its status was clientHold when checked at 17:14 UTC on 2 December (reason not public) | WHOIS |
 | 2026-12-01 16:50 | New promo image uploaded for a one-day recruiting event on 2 Dec | OSS `Last-Modified` |
 | 2026-12-02 | This investigation; reports filed with 9 organisations | [takedown log](docs/takedown-log.md) |
+| 2026-12-02 17:16 – 17:25 | The scheme's public URLs saved to the Wayback Machine | [snapshots](docs/infrastructure.md#wayback-machine-snapshots) |
 
 ---
 

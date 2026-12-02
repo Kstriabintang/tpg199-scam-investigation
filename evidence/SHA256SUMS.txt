@@ -33,3 +33,14 @@ e057eb7b8504a967799eeed83ee221d0efa8591a648b5cd0538d9b1fca90970f  ./http/pg1oss_
 a1c4c52cab91b85fda9a1087a358bca42845efd1ec20349d6ba32c3dd49362cb  ./http/www.pgapp.work_headers.txt
 725f6eaaf7da4a7006a38e8e2b107b21b749ed6c371e4164b3b85ec0ecf15f41  ./http/www.pgapp01.vip_pg-in.mp4_headers.txt
 a97255a189d96730c0a5c5d34fc256bb77d1d9a0ecc2afaef6b1bd827c409dc6  ./iframe/samples_SHA256SUMS.txt
+858c768bcb3b52f4788ddfe164dddacb4682f5eff54bfa74e0a77de563589967  ./dns-whois/captured_at_utc_siblings.txt
+722cfd52046ba09975df0baf2c25f7742152b2fb7d9d595cd3c14436dc7ac9e5  ./dns-whois/dns_atrclll.net.txt
+9ea4ae448208c5aa28654524adce49a8a3fb57d66afd01bbcc72ef51e4ddc474  ./dns-whois/dns_pg-appa.com.txt
+2bd040269c8f474b5ca5aa7e0932089d2d3701da4a8e5844c3225aae0c1bf5f4  ./dns-whois/dns_pg-palateglobal.com.txt
+056f6a967aeed49053d72ea3e113996acf9e82d9938ee25689b6097feaf51ce9  ./dns-whois/dns_tpg120.com.txt
+3b59f9c3bd195fd97906e344fc5028c286326eb2880041f7aa170888b5c01d70  ./dns-whois/whois_atrclll.net.txt
+47858f8a6c1828f92b4bae1260012360eec516793711e157722918c397d3d0c1  ./dns-whois/whois_pg-appa.com.txt
+16c8abcaa7efff8be93f01236849a158609d9b700b60c1076d70c17371b811af  ./dns-whois/whois_pg-palateglobal.com.txt
+c97d33acd35bf72388a93213ae4f6e9d78e437845ef3a1f9ec6f5e19e71d3f18  ./dns-whois/whois_tpg120.com.txt
+1c34a8b4ca28bc715c0aaa89440006adcff7447991a46be7a2e01eae01eeac46  ./third-party/urlscan_scans_sfefsege88.tsv
+dc4b62bb59e01375e3785dd41eb7b415ab4347114025cca385447eb27454b9e1  ./third-party/wayback_snapshots.tsv
