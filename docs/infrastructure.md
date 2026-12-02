@@ -37,7 +37,7 @@ All registrant data is privacy-redacted by the registrars. Raw WHOIS, RDAP and D
 
 ### urlscan.io scans by others
 
-Other people had scanned sibling sites before this investigation. urlscan.io's public search for `domain:sfefsege88.shop` returns seven public scans, submitted by others between 21 and 30 November 2026. urlscan's search matches any domain a scanned page contacted, so **urlscan indexes these scans under `sfefsege88.shop`**; the request lists themselves need a urlscan login and were not read. Each public result page carries urlscan's automated label "Potentially Malicious". Submission method and country are urlscan metadata; who the submitters are is not known.
+Other people had scanned sibling sites before this investigation. urlscan.io's public search for `domain:sfefsege88.shop` returned seven public scans when read on 2 December at 17:14 UTC, submitted by others between 21 and 30 November 2026. urlscan's search matches any domain a scanned page contacted, so **urlscan indexes these scans under `sfefsege88.shop`**; the request lists themselves need a urlscan login and were not read. Each public result page carries urlscan's automated label "Potentially Malicious". Submission method and country are urlscan metadata; who the submitters are is not known.
 
 | Scanned (UTC) | Page (invite codes masked) | Submitted | Screenshot shows | urlscan result |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Other people had scanned sibling sites before this investigation. urlscan.io's p
 
 `atrclll.net` is a differently branded register page that loaded the same hidden-iframe host (per urlscan's index) and uses the same Cloudflare nameserver pair. Whether it belongs to the same operation is not established here.
 
-The investigator then submitted `tpg199.com` and `tpg01.com` to urlscan.io on 2 December 2026 (17:50 and 17:55 UTC), the first scans of either name there. Both carry the same automated label and **both are indexed under `sfefsege88.shop`** as well: [01a237e1…](https://urlscan.io/result/01a237e1-10a3-70f8-a1af-27dc0e2d7de0/) (`tpg199.com`) and [01a237e5…](https://urlscan.io/result/01a237e5-bb32-70fa-abdd-48098fc52025/) (`tpg01.com`). Table: [`evidence/third-party/urlscan_scans_investigator.tsv`](../evidence/third-party/urlscan_scans_investigator.tsv).
+The investigator then submitted `tpg199.com` and `tpg01.com` to urlscan.io on 2 December 2026 (17:50 and 17:55 UTC), the first public scans of either name there. Both carry the same automated label and **both are indexed under `sfefsege88.shop`** as well: [01a237e1…](https://urlscan.io/result/01a237e1-10a3-70f8-a1af-27dc0e2d7de0/) (`tpg199.com`) and [01a237e5…](https://urlscan.io/result/01a237e5-bb32-70fa-abdd-48098fc52025/) (`tpg01.com`). Table: [`evidence/third-party/urlscan_scans_investigator.tsv`](../evidence/third-party/urlscan_scans_investigator.tsv).
 
 Derived table with full scan IDs: [`evidence/third-party/urlscan_scans_sfefsege88.tsv`](../evidence/third-party/urlscan_scans_sfefsege88.tsv); WHOIS and DNS for the four names in [`evidence/dns-whois/`](../evidence/dns-whois/).
 
