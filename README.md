@@ -52,10 +52,10 @@
 | 4 | 205 "referral reward" notices in a fixed grade rotation, with equal counts and no timestamps: generated social proof | [API card](docs/img/inspect/05-social-proof.png) |
 | 5 | Hidden 0×0 iframe on every page → Coruna-like iOS exploit framework + fake Cloudflare challenge | [view-source](docs/img/screens/07-view-source-hidden-iframe.png) · [loader card](docs/img/inspect/07-loader.png) · [trait table](docs/img/inspect/08-coruna-traits.png) |
 | 6 | Borrowed legitimacy: "partner of the Indonesian government", a fake Google Play page, a wall of real food-platform logos, a dormant Colorado company renamed to the brand in December 2025, and a real Indonesian micro company registered for consulting and advertising, not finance | [screens](#the-app-as-a-visitor-sees-it) · [legitimacy](docs/scheme.md#how-it-looks-legitimate) |
-| 7 | One operator: 14 domains on one Cloudflare nameserver pair, `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
+| 7 | One operator: 13 PG names on one Cloudflare nameserver pair (a differently branded page, `atrclll.net`, shares it), `api.tpg199.com` = `pgapi.vip` (byte-identical API), same app shell on `tpg01.com` | [infrastructure](docs/infrastructure.md) |
 | 8 | Older than the domain: backend content dates back to **January 2025**; the current domains were registered in **March 2026** | [timeline](#timeline) |
 | 9 | The scheme's own handbook promises a JR3 member Rp 135.000 a day and Rp 49.275.000 a year on a Rp 4.560.000 deposit (on its own figures, 10.8 times the deposit a year) | [handbook table](docs/img/promo-public/handbook-p11-guarantee-table.jpg) · [grades](docs/scheme.md#grades-and-rewards) |
-| 10 | Others recorded it first: seven public urlscan.io scans by other submitters (21–30 Nov 2026) of PG sibling sites, all indexed by urlscan under the iframe host `sfefsege88.shop`; one sibling, `tpg120.com`, was registered 2 seconds before `tpg199.com` | [independent records](docs/infrastructure.md#independent-records) |
+| 10 | Others recorded it first: seven public urlscan.io scans by other submitters (21–30 Nov 2026) of six PG pages and one differently branded page (`atrclll.net`), all indexed by urlscan under the iframe host `sfefsege88.shop`; one sibling, `tpg120.com`, was registered 2 seconds before `tpg199.com` | [independent records](docs/infrastructure.md#independent-records) |
 
 ---
 
@@ -143,7 +143,7 @@ flowchart TB
         PV["www.pgapp01.vip<br/>promo video"]
         IF["8822102659.sfefsege88.shop<br/>hidden iframe · exploit framework<br/>fake Cloudflare gate"]
         HB["pg-palate.com → palateglobal88.com<br/>'employee handbook' PDFs"]
-        SIB["sibling sites in others' urlscan.io scans<br/>tpg120.com (clientHold) · pg-appa.com<br/>pg-palateglobal.com · atrclll.net ('ATR')"]
+        SIB["in others' urlscan.io scans<br/>PG sites tpg120.com (clientHold) · pg-appa.com<br/>pg-palateglobal.com · differently branded atrclll.net"]
     end
     HB --> TG["Telegram channel THE_PALATE_GLOBAL<br/>WhatsApp channel"]
     T1 --> API
