@@ -44,7 +44,7 @@ What they show:
 
 - **Pay to be hired.** `tx168` "Anda akan membayar Jaminan Kerja sebesar Rp {price} untuk bergabung dengan {grade}." and the top-up prompt when the balance is short.
 - **Recruiting pays.** `Komisi Bawahan` (downline commission), `Hadiah Referral`, `Hadiah Peningkatan Tim ABC` (Team ABC upgrade reward), `Akumulasi Upgrade {count} Anggota Tim ABC`.
-- **A withdrawal stall is ready.** The COSCOIN "tax department, 72 hours T+2" text (quoted word for word in a 2024 US regulator's charges against Coscoin LLC, see [scheme](scheme.md#the-promises)), a `Pajak` field in the withdrawal form.
+- **A leftover withdrawal stall.** The COSCOIN "tax department, 72 hours T+2" text, quoted almost word for word in a 2024 US regulator's Statement of Charges against Coscoin LLC ([scheme](scheme.md#the-promises)); in PG's bundle it is the body of a "Team Leader Responsibilities" modal. Separately, a `Pajak` field in the withdrawal form.
 - **A reused kit.** A Thai baht rate (`"thb_rate":{"value":"36.59"}`) in the home-feed response, Indian `IFSC` in the bank form (next to a machine-translated "Pers Internasional Bersatu"), `USDT-TRC20` wallets, a stale brand name.
 
 ### API base URL
