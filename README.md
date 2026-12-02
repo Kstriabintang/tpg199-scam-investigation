@@ -2,7 +2,7 @@
 
 # PG / The Palate Global
 
-### Anatomy of a "pay-to-get-hired" scam aimed at Indonesia, and the iPhone exploit-kit framework it loads in a hidden iframe
+### Anatomy of a "pay-to-get-hired" scam aimed at Indonesia, and the Coruna-like iPhone exploit framework it loads in a hidden iframe
 
 <p>
 <a href="report/PG-tpg199-investigation-report.pdf"><img alt="Report" src="https://img.shields.io/badge/report-PDF-F04438?style=for-the-badge&labelColor=0B1220"></a>
@@ -33,7 +33,7 @@
 - **What it is.** `tpg199.com` runs a mobile web app called **PG** that "hires" Indonesians as permanent employees. To get a position you top up a balance and pay a **"Jaminan Kerja" (Job Guarantee)**, from tens of thousands to millions of rupiah. Daily "tasks" (rating restaurants for Rp 2.100 each) are the cover; the real money is **recruiting**: referral rewards and a three-level downline commission (Team A 10 %, B 5 %, C 2 %). This is a Ponzi scheme with a pyramid on top.
 - **The app gives itself away.** Its own code holds the pay-to-join message, a ready-made "your withdrawal is waiting for the tax office, 72 hours" excuse that **still names another scam brand (COSCOIN)**, a "Pajak" (tax) line on withdrawals, Indian IFSC + USDT-TRC20 payout fields, and a Thai baht exchange rate in the API. One kit, reused across countries.
 - **Its social proof is generated.** The public API returns **205 "referral reward" announcements built from only 6 amounts**, one per grade.
-- **It also attacks the visitor's phone.** Every page load embeds a **hidden 0×0 iframe** to `sfefsege88.shop`. That iframe serves an obfuscated framework that **matches Google GTIG's published description of the "Coruna" iOS exploit kit** (used, per GTIG, by UNC6691, a financially motivated actor operating from China, to steal financial information), wrapped in a telemetry layer whose Chinese comments talk about a **"chain decryptor"**. It also ships a **fake Cloudflare "Verify you are human" page**.
+- **It also targets the visitor's phone.** Every page load embeds a **hidden 0×0 iframe** to `sfefsege88.shop`. That iframe serves an obfuscated framework that **matches Google GTIG's published description of the "Coruna" iOS exploit kit** (used, per GTIG, by UNC6691, a financially motivated actor operating from China, to steal financial information), wrapped in a telemetry layer whose Chinese comments talk about a **"chain decryptor"**. It also ships a **fake Cloudflare "Verify you are human" page**.
 - **Infrastructure.** 8 domains sit on the same Cloudflare nameserver pair (`demi`/`woz`), a strong sign of a single account; images sit in an **Alibaba Cloud OSS** bucket in Singapore, recruitment mail on **Alibaba Mail**, and a **fake Google Play page** on **Amazon S3 + CloudFront**. `tpg199.com` and its mirror `tpg01.com` were registered **4 seconds apart**.
 - **Status.** Reported on 2 December 2026 to Indonesia's Komdigi and OJK, the registrars (GMO Internet, Gname), Cloudflare, AWS, Alibaba Cloud, Google Safe Browsing and Netcraft. See the [takedown log](docs/takedown-log.md).
 

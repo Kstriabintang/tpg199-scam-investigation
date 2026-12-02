@@ -18,12 +18,14 @@ Every report was filed on **2 December 2026** (times in WIB, UTC+7) under the in
 | 20:55 | Cloudflare `abusereply@`, ×7 | per-report evidence and reproduction steps | delivered |
 | 21:05 | Netcraft "report an issue" | dispute of the "no threats" result for 5 URLs, with screenshot | submitted for human review |
 | ~21:15 | **Google Safe Browsing, Web Malware** ×4 | iframe loader page, iframe entry URL, `tpg199.com`, `tpg01.com` | "Submission was successful" ×4 |
-| ~21:18 | **Netcraft**, malware | 5 URLs incl. loader page and `cf-gate.js` | submitted (`xGnIVHX77wbgYU7tlWnhq9E7vT0GI6xX`) |
-| pending | Cloudflare `abusereply@` | malware + Cloudflare impersonation evidence for `sfefsege88.shop` | prepared |
-| pending | Gname + Cloudflare | `pgapp01.vip` (promo video host, found after the first round) | to be reported |
+| ~21:18 | **Netcraft**, malware | 5 URLs incl. loader page and `cf-gate.js` | automated: "no threats found" (`xGnIVHX77wbgYU7tlWnhq9E7vT0GI6xX`) |
+| ~22:00 | Cloudflare `abusereply@` (report 7ff5c25bc02394b1) | malware + Cloudflare impersonation evidence for `sfefsege88.shop` | delivered |
+| ~22:05 | **Gname**, follow-up | `pgapp01.vip` (promo video host, found after the first round) + exploit-framework escalation, public report attached | delivered |
+| ~21:59 | **Cloudflare** abuse form | `www.pgapp01.vip` | report ID ef7e9987a94fdd74, confirmation received |
+| 22:04 | Netcraft "report an issue" | dispute of the automated "no threats found" on the malware submission (5 URLs), with reproduction steps | submitted for human review |
 | pending | `.shop` registrar | `sfefsege88.shop` | registry lookup was rate-limited |
 
-Status checks on 2 December 21:10 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
+All 15 report e-mails were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
 
 ## Why the scanners said "no threats found"
 
