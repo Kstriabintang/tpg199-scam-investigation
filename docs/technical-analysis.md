@@ -44,7 +44,7 @@ What they show:
 
 - **Pay to be hired.** `tx168` "Anda akan membayar Jaminan Kerja sebesar Rp {price} untuk bergabung dengan {grade}." and the top-up prompt when the balance is short.
 - **Recruiting pays.** `Komisi Bawahan` (downline commission), `Hadiah Referral`, `Hadiah Peningkatan Tim ABC` (Team ABC upgrade reward), `Akumulasi Upgrade {count} Anggota Tim ABC`.
-- **Withdrawals will be stalled.** The COSCOIN "tax department, 72 hours T+2" text, a `Pajak` field in the withdrawal form.
+- **A withdrawal stall is ready.** The COSCOIN "tax department, 72 hours T+2" text (quoted word for word in a 2024 US regulator's charges against Coscoin LLC, see [scheme](scheme.md#the-promises)), a `Pajak` field in the withdrawal form.
 - **A reused kit.** A Thai baht rate (`"thb_rate":{"value":"36.59"}`) in the home-feed response, Indian `IFSC` in the bank form (next to a machine-translated "Pers Internasional Bersatu"), `USDT-TRC20` wallets, a stale brand name.
 
 ### API base URL
@@ -134,7 +134,7 @@ Google's Threat Intelligence Group described **Coruna** (named so by its develop
 
 <img src="img/inspect/08-coruna-traits.png" alt="Trait comparison">
 
-**Assessment.** The sfefsege88.shop loader matches the published Coruna web framework on every trait in the table, including the less obvious ones: resource names derived from a hash of a 16-hex salt plus an ID, cut to 40 characters, the naming scheme both GTIG and cside describe; the status codes and version boundaries; the IndexedDB Blob private-browsing test; the Lockdown Mode and WebRTC checks.
+**Assessment.** The sfefsege88.shop loader matches the published Coruna web framework on every trait marked "match" in the table, including the less obvious ones: resource names derived from a hash of a 16-hex salt plus an ID, cut to 40 characters, the naming scheme both GTIG and cside describe; the status codes; the IndexedDB Blob test; the WebRTC check. It also has what reads as the Lockdown Mode check both write-ups mention (they describe the behaviour, not the mechanism).
 
 **Differences.** The global name (`Lwgums`; cside's sample: `vKTo89`), the salt, and the 40-hex module names, which were not found in cside's published list. `sfefsege88.shop` is in neither write-up's indicators. The "Hermes" telemetry wrapper and the fake Cloudflare gate are described in neither. Reading: the same framework, a different build, with an operator-side wrapper added.
 
