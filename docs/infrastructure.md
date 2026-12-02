@@ -82,6 +82,8 @@ The snapshots are listed as timestamps, not links; open one at `https://web.arch
 > [!CAUTION]
 > Saving `tpg199.com` made the archive's own browser load the page, hidden iframe included, and the archive **stored the iframe's loader page** as well (capture 17:16:46 UTC; 60,279 bytes, against 59,912 bytes in this investigation's capture, with the same markers). The snapshots of `tpg199.com`, `tpg01.com`, `pg-palateglobal.com` and `atrclll.net` may therefore load it. **Do not open them on an iPhone.** That is why they are not linked here; the handbook PDFs and the bundle are not linked because this repository withholds them.
 
+The Internet Archive was notified on 3 December 2026 and asked to restrict playback of the captures from the iframe host ([takedown log](takedown-log.md)).
+
 ## Hosting
 
 | Layer | Provider | How it was identified |

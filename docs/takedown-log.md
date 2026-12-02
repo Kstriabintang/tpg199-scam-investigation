@@ -28,11 +28,13 @@ The first reports were filed on **2 December 2026**, follow-ups for domains foun
 | 3 Dec 00:44 | **Name SRS AB** (registrar) | `pg-palate.com` | delivered |
 | 3 Dec 00:44 | **Cosmotown** (registrar) | `pg-palateglobal.com` | delivered |
 | 3 Dec 00:44 | **Telegram** (`abuse@`) | `t.me/THE_PALATE_GLOBAL` | delivered |
-| pending | Cloudflare (new hostnames); Telegram and WhatsApp in-app reports | hostnames and channels found after the first round | not yet filed |
+| 3 Dec 01:22 – 01:29 | **Cloudflare** abuse form, ×5 | `www.pg-palate.com`, `palateglobal88.com` (the two handbook PDFs), `pg-appa.com`, `pg-palateglobal.com`, `atrclll.net` | report IDs c5c2587a43828b76, 2b848e715fc7e3d4, 0854fec5d77fa728, 2454988c398610d4, 9b6cbfa93a12fbfb; confirmations received |
+| 3 Dec 01:22 | **Internet Archive** (`info@`) | the two captures from the iframe host that the archive stored as a side effect of this investigation's Save Page Now request ([infrastructure](infrastructure.md#wayback-machine-snapshots)); asked to restrict their playback and keep the `tpg199.com` captures | delivered |
+| pending | Telegram and WhatsApp in-app reports | channels found after the first round | not yet filed |
 
 Observed on 3 December: `tpg120.com`, a sibling site found later and not in these reports, already had registry status clientHold (last registry update 1 December 05:31 UTC, before the first report). The reason is not public; it is noted here so that it is not mistaken for a result of these reports.
 
-All 15 report e-mails of 2 December and the 5 follow-ups of 3 December were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
+All 15 report e-mails of 2 December and the 6 e-mails of 3 December (5 follow-ups and the note to the Internet Archive) were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
 
 ## Why the scanners said "no threats found"
 
