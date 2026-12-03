@@ -45,7 +45,7 @@ One question: is `tpg199.com` a scam, and who hosts it, so that the right partie
 
 - The web/API origin behind Cloudflare is unknown.
 - `sfefsege88.shop` registration data was rate-limited on 2 December and read later the same day from the GMO Registry RDAP (Gname, registered 2026-10-19).
-- The link between the sibling sites and `sfefsege88.shop` rests on urlscan's search index and screenshots; the scans' request lists were not read.
+- The link between the sibling sites and `sfefsege88.shop` first rested on urlscan's search index and screenshots (the scans' request lists were not read). On 3 December it was confirmed by fetching the pages' HTML ([details](infrastructure.md#independent-records)).
 - The Coruna link is a **match to published descriptions**, not a sample-to-sample comparison and not proof of any infection.
 - Promises, prices and events change daily; the captures are a snapshot of 2 December 2026.
 - The Colorado register shows a dormant entity renamed to the brand in December 2025; who filed that is not on the public record.

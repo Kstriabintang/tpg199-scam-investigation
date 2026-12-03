@@ -28,13 +28,15 @@ The first reports were filed on **2 December 2026**, follow-ups for domains foun
 | 3 Dec 00:44 | **Name SRS AB** (registrar) | `pg-palate.com` | delivered |
 | 3 Dec 00:44 | **Cosmotown** (registrar) | `pg-palateglobal.com` | delivered |
 | 3 Dec 00:44 | **Telegram** (`abuse@`) | `t.me/THE_PALATE_GLOBAL` | delivered |
-| 3 Dec 01:22 – 01:29 | **Cloudflare** abuse form, ×5 | `www.pg-palate.com`, `palateglobal88.com` (the two handbook PDFs), `pg-appa.com`, `pg-palateglobal.com`, `atrclll.net` | report IDs c5c2587a43828b76, 2b848e715fc7e3d4, 0854fec5d77fa728, 2454988c398610d4, 9b6cbfa93a12fbfb; confirmations received |
+| 3 Dec 01:22 – 01:29 | **Cloudflare** abuse form, ×5 | `www.pg-palate.com`, `palateglobal88.com` (the two handbook PDFs), `pg-appa.com`, `pg-palateglobal.com`, `atrclll.net` | report IDs c5c2587a43828b76, 2b848e715fc7e3d4, 0854fec5d77fa728, 2454988c398610d4, 9b6cbfa93a12fbfb; confirmations received; automated reply "could not detect any abusive or malicious content" for four of them (3 Dec 02:50 – 04:22), none yet for `pg-appa.com` |
 | 3 Dec 01:22 | **Internet Archive** (`info@`) | the two captures from the iframe host that the archive stored as a side effect of this investigation's Save Page Now request ([infrastructure](infrastructure.md#wayback-machine-snapshots)); asked to restrict their playback and keep the `tpg199.com` captures | delivered |
+| 3 Dec 07:01 – 07:04 | **Alibaba Cloud**, automated notice ×3 | reply to the report of 2 December | "Alibaba Cloud did not provide services to the asset you complained about", listing `pg-mr.com` and `tpg199.com`; the OSS bucket and the mailboxes named in the report were not assessed. Re-report prepared |
+| 3 Dec 09:11 – 09:13 | **Gname**, automated reply ×3 | reply to all three e-mails | "we do not accept or monitor abuse reports via email": reports must go through Gname's web form. Resubmission through the form pending |
 | pending | Telegram and WhatsApp in-app reports | channels found after the first round | not yet filed |
 
 Observed on 3 December: `tpg120.com`, a sibling site found later and not in these reports, already had registry status clientHold (last registry update 1 December 05:31 UTC, before the first report). The reason is not public; it is noted here so that it is not mistaken for a result of these reports.
 
-All 15 report e-mails of 2 December and the 6 e-mails of 3 December (5 follow-ups and the note to the Internet Archive) were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB: none of the domains was yet listed by Komdigi TrustPositif or Google Safe Browsing. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
+All 15 report e-mails of 2 December and the 6 e-mails of 3 December (5 follow-ups and the note to the Internet Archive) were confirmed delivered by the sending service; no bounces. Status checks on 2 December 21:33 WIB and 3 December 10:31 WIB: none of the domains was yet listed by Komdigi TrustPositif or flagged by Google Safe Browsing, and on 3 December `tpg199.com`, `tpg01.com`, `pg-palateglobal.com` and `pg-appa.com` still answered, `tpg199.com` with the hidden iframe in place. Re-check any time with [`tools/check-status.sh`](../tools/check-status.sh).
 
 ## Why the scanners said "no threats found"
 
@@ -44,6 +46,7 @@ Netcraft and Cloudflare's first replies were automated and negative. That was ex
 2. **Nothing to see in the HTML.** The page is an empty app shell; the incriminating text is inside a JavaScript bundle, and the payment screens only appear after registration. Crawlers do not register.
 3. **Unhelpful URLs (my mistake).** Four of the submitted URLs answer a plain `GET` with nothing useful: `pgapi.vip/index.php/api/` and `thepalateglobal.com` return 404, `wss://api.pgjob.net/ws/v2` is a WebSocket, and the OSS bucket refuses requests without a `Referer`. To a scanner they look dead.
 4. **Cloaking.** The iframe host returns an empty body to plain requests and serves its loader only to a browser-like request chain.
+5. **Wrong door.** Two reports missed their target. Gname's WHOIS abuse address answers automatically that it takes reports only through its web form. Alibaba Cloud's notices assessed the two website names mentioned in the e-mail, which sit behind Cloudflare, not the bucket and mailboxes the report named.
 
 What worked better: reporting the hidden iframe as **malware**, giving scanners URLs that return content, writing reproduction steps a human can follow in two minutes, and going to the parties who can act without a classifier: **registrars**, **hosting providers**, and Indonesia's **Komdigi** and **OJK**.
 

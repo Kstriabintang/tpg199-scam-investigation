@@ -1,0 +1,10 @@
+# Plain GET of each page's HTML on 2026-12-03 03:32-03:33 UTC (curl, Android Chrome user agent, no login, nothing executed).
+# The HTML files themselves are withheld: they carry the live hidden iframe. Hashes are of the bytes as served.
+# tpg199.com's hash equals the 2 December capture listed in WITHHELD_SHA256.txt.
+url	http	bytes	sha256	app_bundle	bundle_sha256	hidden_iframe
+https://tpg199.com/	200	6343	f937558ae7bf3dc5985925af642cc2f0064c9720c9dee32ccd0aa915b0ef227f	static/js/index.82aae029.js	c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b	id=__c2frame to 8822102659[.]sfefsege88[.]shop/s/8822102659
+https://pg-palateglobal.com/	200	6343	f937558ae7bf3dc5985925af642cc2f0064c9720c9dee32ccd0aa915b0ef227f	static/js/index.82aae029.js	c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b	id=__c2frame to 8822102659[.]sfefsege88[.]shop/s/8822102659
+https://pg-appa.com/	200	6343	f937558ae7bf3dc5985925af642cc2f0064c9720c9dee32ccd0aa915b0ef227f	static/js/index.82aae029.js	c98671cb82ad9f9fab1631a25e9145e36823bfcc8d3e0cb75891811d665a230b	id=__c2frame to 8822102659[.]sfefsege88[.]shop/s/8822102659
+https://atrclll.net/	200	3917	3251e2dfaedf6096c88ab3ae9693a167b27457b5aeb1ff3c7670550f59f6301a	-	-	none in this file; it frames /h5/index.html
+https://atrclll.net/h5/index.html	200	3420	7d71035fd098ebdb430f73cb3f6433a5ab947151263eb91b847e82b5dd768008	h5/static/js/index.04c8e674.js	not fetched	id=__c2frame to 8822102659[.]sfefsege88[.]shop/s/8822102659
+https://www.pg-palate.com/	200	2649	2ad00ecff2f6fed8dde93e3240115b3828edb6095951ea37617d6da811a4f39b	-	-	none
